@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: smart-canteen-streamlit
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python -m src.train_model
+    startCommand: streamlit run app.py --server.address 0.0.0.0 --server.port $PORT

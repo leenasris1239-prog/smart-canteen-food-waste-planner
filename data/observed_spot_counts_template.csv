@@ -1,0 +1,1 @@
+service_date,meal_slot,item_id,units_prepared,units_sold,leftover_units,other_disposal_units,event_flag,event_type,day_type,exam_flag,weather_condition,temperature_c,stockout_flag,stockout_time,data_source_type

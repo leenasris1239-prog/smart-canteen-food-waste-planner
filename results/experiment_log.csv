@@ -1,0 +1,2 @@
+experiment_id,seed,dataset,model,split,censoring,notes
+EXP-001,42,84 days x 12 items,RandomForestRegressor,Chronological 70/15/15,Stock-out rows excluded from ordinary training,Synthetic controlled benchmark; not campus performance

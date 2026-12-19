@@ -1,0 +1,9 @@
+Requirement,Implementation,Evidence/Test
+FR-01,src/preprocessing.py,tests/test_inventory.py
+FR-02,src/modeling.py and src/train_model.py,results/model_metrics.csv
+FR-03,src/decision_engine.py and stockout_flag,tests/test_acceptance.py
+FR-04,src/decision_engine.py and src/simulator.py,tests/test_decision_engine.py
+FR-05,app.py and src/manager_override.py,results/manager_overrides.csv
+NFR-01,Shelf-life shown and no automated food-safety decision,docs/SRS.md
+NFR-02,Cost formulas and assumptions,docs/cost_assumptions.md
+NFR-03,Event scenario controls,tests/test_acceptance.py

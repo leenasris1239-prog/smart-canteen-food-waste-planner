@@ -1,0 +1,13 @@
+item_id,item_name,meal_slot,selling_price,unit_food_cost,shortage_penalty,shelf_life_hours,capacity
+I01,Idli,Breakfast,25,9,12,4,180
+I02,Masala Dosa,Breakfast,55,22,20,3,130
+I03,Pongal,Breakfast,35,14,13,4,120
+I04,Veg Meals,Lunch,85,42,30,3,150
+I05,Chicken Rice,Lunch,100,52,38,3,120
+I06,Lemon Rice,Lunch,55,22,18,4,130
+I07,Poori,Breakfast,40,16,15,3,120
+I08,Sambar Rice,Lunch,60,25,20,4,130
+I09,Sandwich,Evening,45,18,16,5,100
+I10,Veg Puff,Evening,25,10,10,8,140
+I11,Tea,All Day,12,4,6,2,220
+I12,Fresh Juice,Evening,35,15,12,2,90

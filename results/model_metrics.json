@@ -1,0 +1,17 @@
+{
+  "train_start": "2026-09-08",
+  "train_end": "2026-10-31",
+  "validation_end": "2026-11-12",
+  "test_start": "2026-11-13",
+  "test_end": "2026-11-23",
+  "train_rows_after_censor_exclusion": 279,
+  "test_rows": 132,
+  "baseline_MAE": 12.463203463203463,
+  "model_MAE": 10.151879312606583,
+  "baseline_RMSE": 15.094599656019705,
+  "model_RMSE": 13.019108376458103,
+  "baseline_WAPE": 0.1698299635741568,
+  "model_WAPE": 0.1383346824882904,
+  "model_version": "rf-1.0.0",
+  "data_note": "Synthetic benchmark. Test ground truth is simulation-only actual_demand."
+}

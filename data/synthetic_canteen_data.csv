@@ -1,0 +1,1009 @@
+service_date,meal_slot,item_id,item_name,units_prepared,units_sold,leftover_units,other_disposal_units,selling_price,unit_food_cost,shortage_penalty,shelf_life_hours,price_band,event_flag,event_type,day_type,exam_flag,weather_condition,temperature_c,stockout_flag,stockout_time,actual_demand,data_source_type
+2026-09-01,Breakfast,I01,Idli,99,99,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,24.7,1,Before service end,109,synthetic_simulation
+2026-09-01,Breakfast,I02,Masala Dosa,69,58,11,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,24.7,0,,58,synthetic_simulation
+2026-09-01,Breakfast,I03,Pongal,60,60,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,24.7,1,Before service end,62,synthetic_simulation
+2026-09-01,Lunch,I04,Veg Meals,95,95,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,24.7,1,Before service end,100,synthetic_simulation
+2026-09-01,Lunch,I05,Chicken Rice,87,87,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,24.7,1,Before service end,91,synthetic_simulation
+2026-09-01,Lunch,I06,Lemon Rice,71,66,5,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,24.7,0,,66,synthetic_simulation
+2026-09-01,Breakfast,I07,Poori,55,55,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,24.7,1,Before service end,62,synthetic_simulation
+2026-09-01,Lunch,I08,Sambar Rice,65,65,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,24.7,1,Before service end,73,synthetic_simulation
+2026-09-01,Evening,I09,Sandwich,51,48,3,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,24.7,0,,48,synthetic_simulation
+2026-09-01,Evening,I10,Veg Puff,75,75,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,24.7,1,Before service end,77,synthetic_simulation
+2026-09-01,All Day,I11,Tea,152,152,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,24.7,1,Before service end,189,synthetic_simulation
+2026-09-01,Evening,I12,Fresh Juice,43,36,7,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,24.7,0,,36,synthetic_simulation
+2026-09-02,Breakfast,I01,Idli,94,94,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,96,synthetic_simulation
+2026-09-02,Breakfast,I02,Masala Dosa,73,73,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,94,synthetic_simulation
+2026-09-02,Breakfast,I03,Pongal,57,57,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.8,0,,57,synthetic_simulation
+2026-09-02,Lunch,I04,Veg Meals,107,106,1,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.8,0,,106,synthetic_simulation
+2026-09-02,Lunch,I05,Chicken Rice,76,76,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.8,1,Before service end,80,synthetic_simulation
+2026-09-02,Lunch,I06,Lemon Rice,67,58,9,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.8,0,,58,synthetic_simulation
+2026-09-02,Breakfast,I07,Poori,59,59,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,62,synthetic_simulation
+2026-09-02,Lunch,I08,Sambar Rice,70,63,7,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.8,0,,63,synthetic_simulation
+2026-09-02,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.8,0,,51,synthetic_simulation
+2026-09-02,Evening,I10,Veg Puff,78,78,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,85,synthetic_simulation
+2026-09-02,All Day,I11,Tea,152,152,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,163,synthetic_simulation
+2026-09-02,Evening,I12,Fresh Juice,46,45,1,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.8,0,,45,synthetic_simulation
+2026-09-03,Breakfast,I01,Idli,84,83,1,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,30.3,0,,83,synthetic_simulation
+2026-09-03,Breakfast,I02,Masala Dosa,80,70,10,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,30.3,0,,70,synthetic_simulation
+2026-09-03,Breakfast,I03,Pongal,62,52,10,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,30.3,0,,52,synthetic_simulation
+2026-09-03,Lunch,I04,Veg Meals,93,76,17,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,30.3,0,,76,synthetic_simulation
+2026-09-03,Lunch,I05,Chicken Rice,81,80,1,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,30.3,0,,80,synthetic_simulation
+2026-09-03,Lunch,I06,Lemon Rice,65,65,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,30.3,1,Before service end,67,synthetic_simulation
+2026-09-03,Breakfast,I07,Poori,53,53,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,30.3,0,,53,synthetic_simulation
+2026-09-03,Lunch,I08,Sambar Rice,65,65,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,30.3,1,Before service end,73,synthetic_simulation
+2026-09-03,Evening,I09,Sandwich,44,41,3,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,30.3,0,,41,synthetic_simulation
+2026-09-03,Evening,I10,Veg Puff,77,66,11,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,30.3,0,,66,synthetic_simulation
+2026-09-03,All Day,I11,Tea,152,148,4,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,30.3,0,,148,synthetic_simulation
+2026-09-03,Evening,I12,Fresh Juice,42,40,2,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,30.3,0,,40,synthetic_simulation
+2026-09-04,Breakfast,I01,Idli,94,94,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,30.3,1,Before service end,104,synthetic_simulation
+2026-09-04,Breakfast,I02,Masala Dosa,78,77,1,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,30.3,0,,77,synthetic_simulation
+2026-09-04,Breakfast,I03,Pongal,67,56,11,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,30.3,0,,56,synthetic_simulation
+2026-09-04,Lunch,I04,Veg Meals,106,101,5,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,30.3,0,,101,synthetic_simulation
+2026-09-04,Lunch,I05,Chicken Rice,90,90,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,30.3,1,Before service end,93,synthetic_simulation
+2026-09-04,Lunch,I06,Lemon Rice,69,69,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,30.3,1,Before service end,75,synthetic_simulation
+2026-09-04,Breakfast,I07,Poori,61,59,2,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,30.3,0,,59,synthetic_simulation
+2026-09-04,Lunch,I08,Sambar Rice,66,59,7,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,30.3,0,,59,synthetic_simulation
+2026-09-04,Evening,I09,Sandwich,50,45,5,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,30.3,0,,45,synthetic_simulation
+2026-09-04,Evening,I10,Veg Puff,78,78,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,30.3,1,Before service end,87,synthetic_simulation
+2026-09-04,All Day,I11,Tea,177,155,22,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,30.3,0,,155,synthetic_simulation
+2026-09-04,Evening,I12,Fresh Juice,49,45,4,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,30.3,0,,45,synthetic_simulation
+2026-09-05,Breakfast,I01,Idli,70,64,6,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,30.5,0,,64,synthetic_simulation
+2026-09-05,Breakfast,I02,Masala Dosa,52,52,0,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,30.5,1,Before service end,65,synthetic_simulation
+2026-09-05,Breakfast,I03,Pongal,48,48,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,30.5,1,Before service end,50,synthetic_simulation
+2026-09-05,Lunch,I04,Veg Meals,70,70,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,30.5,1,Before service end,73,synthetic_simulation
+2026-09-05,Lunch,I05,Chicken Rice,62,62,0,0,100,52,38,3,High,0,None,Weekend,0,Sunny,30.5,1,Before service end,65,synthetic_simulation
+2026-09-05,Lunch,I06,Lemon Rice,51,51,0,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,30.5,1,Before service end,52,synthetic_simulation
+2026-09-05,Breakfast,I07,Poori,44,44,0,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,30.5,1,Before service end,54,synthetic_simulation
+2026-09-05,Lunch,I08,Sambar Rice,55,48,7,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,30.5,0,,48,synthetic_simulation
+2026-09-05,Evening,I09,Sandwich,43,41,2,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,30.5,0,,41,synthetic_simulation
+2026-09-05,Evening,I10,Veg Puff,62,62,0,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,30.5,1,Before service end,67,synthetic_simulation
+2026-09-05,All Day,I11,Tea,109,109,0,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,30.5,1,Before service end,140,synthetic_simulation
+2026-09-05,Evening,I12,Fresh Juice,32,32,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,30.5,0,,32,synthetic_simulation
+2026-09-06,Breakfast,I01,Idli,62,62,0,0,25,9,12,4,Low,0,None,Weekend,0,Cloudy,28.0,1,Before service end,68,synthetic_simulation
+2026-09-06,Breakfast,I02,Masala Dosa,48,43,5,0,55,22,20,3,Medium,0,None,Weekend,0,Cloudy,28.0,0,,43,synthetic_simulation
+2026-09-06,Breakfast,I03,Pongal,44,44,0,0,35,14,13,4,Low,0,None,Weekend,0,Cloudy,28.0,0,,44,synthetic_simulation
+2026-09-06,Lunch,I04,Veg Meals,82,82,0,0,85,42,30,3,High,0,None,Weekend,0,Cloudy,28.0,1,Before service end,85,synthetic_simulation
+2026-09-06,Lunch,I05,Chicken Rice,52,52,0,0,100,52,38,3,High,0,None,Weekend,0,Cloudy,28.0,1,Before service end,59,synthetic_simulation
+2026-09-06,Lunch,I06,Lemon Rice,45,33,12,0,55,22,18,4,Medium,0,None,Weekend,0,Cloudy,28.0,0,,33,synthetic_simulation
+2026-09-06,Breakfast,I07,Poori,38,36,2,0,40,16,15,3,Medium,0,None,Weekend,0,Cloudy,28.0,0,,36,synthetic_simulation
+2026-09-06,Lunch,I08,Sambar Rice,47,44,3,0,60,25,20,4,Medium,0,None,Weekend,0,Cloudy,28.0,0,,44,synthetic_simulation
+2026-09-06,Evening,I09,Sandwich,35,35,0,0,45,18,16,5,Medium,0,None,Weekend,0,Cloudy,28.0,1,Before service end,39,synthetic_simulation
+2026-09-06,Evening,I10,Veg Puff,49,49,0,0,25,10,10,8,Low,0,None,Weekend,0,Cloudy,28.0,1,Before service end,53,synthetic_simulation
+2026-09-06,All Day,I11,Tea,101,84,17,0,12,4,6,2,Low,0,None,Weekend,0,Cloudy,28.0,0,,84,synthetic_simulation
+2026-09-06,Evening,I12,Fresh Juice,34,30,4,0,35,15,12,2,Low,0,None,Weekend,0,Cloudy,28.0,0,,30,synthetic_simulation
+2026-09-07,Breakfast,I01,Idli,82,82,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,29.2,1,Before service end,91,synthetic_simulation
+2026-09-07,Breakfast,I02,Masala Dosa,70,65,5,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,29.2,0,,65,synthetic_simulation
+2026-09-07,Breakfast,I03,Pongal,56,56,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,29.2,1,Before service end,75,synthetic_simulation
+2026-09-07,Lunch,I04,Veg Meals,91,91,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,29.2,1,Before service end,107,synthetic_simulation
+2026-09-07,Lunch,I05,Chicken Rice,82,82,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,29.2,1,Before service end,89,synthetic_simulation
+2026-09-07,Lunch,I06,Lemon Rice,63,62,1,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,29.2,0,,62,synthetic_simulation
+2026-09-07,Breakfast,I07,Poori,58,52,6,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,29.2,0,,52,synthetic_simulation
+2026-09-07,Lunch,I08,Sambar Rice,62,62,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,29.2,1,Before service end,64,synthetic_simulation
+2026-09-07,Evening,I09,Sandwich,50,36,14,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,29.2,0,,36,synthetic_simulation
+2026-09-07,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,29.2,1,Before service end,90,synthetic_simulation
+2026-09-07,All Day,I11,Tea,151,151,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,29.2,1,Before service end,157,synthetic_simulation
+2026-09-07,Evening,I12,Fresh Juice,43,43,0,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,29.2,0,,43,synthetic_simulation
+2026-09-08,Breakfast,I01,Idli,103,99,4,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,33.4,0,,99,synthetic_simulation
+2026-09-08,Breakfast,I02,Masala Dosa,70,70,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,33.4,1,Before service end,78,synthetic_simulation
+2026-09-08,Breakfast,I03,Pongal,69,52,17,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,33.4,0,,52,synthetic_simulation
+2026-09-08,Lunch,I04,Veg Meals,99,99,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,33.4,1,Before service end,122,synthetic_simulation
+2026-09-08,Lunch,I05,Chicken Rice,91,79,12,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,33.4,0,,79,synthetic_simulation
+2026-09-08,Lunch,I06,Lemon Rice,62,57,5,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,33.4,0,,57,synthetic_simulation
+2026-09-08,Breakfast,I07,Poori,57,57,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,33.4,1,Before service end,63,synthetic_simulation
+2026-09-08,Lunch,I08,Sambar Rice,69,69,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,33.4,1,Before service end,70,synthetic_simulation
+2026-09-08,Evening,I09,Sandwich,56,53,3,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,33.4,0,,53,synthetic_simulation
+2026-09-08,Evening,I10,Veg Puff,82,80,2,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,33.4,0,,80,synthetic_simulation
+2026-09-08,All Day,I11,Tea,153,117,36,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,33.4,0,,117,synthetic_simulation
+2026-09-08,Evening,I12,Fresh Juice,41,40,1,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,33.4,0,,40,synthetic_simulation
+2026-09-09,Breakfast,I01,Idli,83,83,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,30.3,1,Before service end,102,synthetic_simulation
+2026-09-09,Breakfast,I02,Masala Dosa,72,72,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,30.3,1,Before service end,76,synthetic_simulation
+2026-09-09,Breakfast,I03,Pongal,65,58,7,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,30.3,0,,58,synthetic_simulation
+2026-09-09,Lunch,I04,Veg Meals,108,106,2,0,85,42,30,3,High,0,None,Weekday,0,Sunny,30.3,0,,106,synthetic_simulation
+2026-09-09,Lunch,I05,Chicken Rice,77,77,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,30.3,1,Before service end,80,synthetic_simulation
+2026-09-09,Lunch,I06,Lemon Rice,66,63,3,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,30.3,0,,63,synthetic_simulation
+2026-09-09,Breakfast,I07,Poori,53,53,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,30.3,1,Before service end,59,synthetic_simulation
+2026-09-09,Lunch,I08,Sambar Rice,70,70,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,30.3,0,,70,synthetic_simulation
+2026-09-09,Evening,I09,Sandwich,56,56,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,30.3,1,Before service end,65,synthetic_simulation
+2026-09-09,Evening,I10,Veg Puff,75,70,5,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,30.3,0,,70,synthetic_simulation
+2026-09-09,All Day,I11,Tea,145,125,20,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,30.3,0,,125,synthetic_simulation
+2026-09-09,Evening,I12,Fresh Juice,47,46,1,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,30.3,0,,46,synthetic_simulation
+2026-09-10,Breakfast,I01,Idli,87,70,17,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,25.6,0,,70,synthetic_simulation
+2026-09-10,Breakfast,I02,Masala Dosa,69,63,6,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,25.6,0,,63,synthetic_simulation
+2026-09-10,Breakfast,I03,Pongal,58,52,6,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,25.6,0,,52,synthetic_simulation
+2026-09-10,Lunch,I04,Veg Meals,85,76,9,0,85,42,30,3,High,0,None,Weekday,0,Rainy,25.6,0,,76,synthetic_simulation
+2026-09-10,Lunch,I05,Chicken Rice,71,71,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,25.6,1,Before service end,99,synthetic_simulation
+2026-09-10,Lunch,I06,Lemon Rice,70,54,16,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,25.6,0,,54,synthetic_simulation
+2026-09-10,Breakfast,I07,Poori,50,50,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,25.6,1,Before service end,75,synthetic_simulation
+2026-09-10,Lunch,I08,Sambar Rice,68,64,4,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,25.6,0,,64,synthetic_simulation
+2026-09-10,Evening,I09,Sandwich,45,45,0,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,25.6,1,Before service end,50,synthetic_simulation
+2026-09-10,Evening,I10,Veg Puff,78,72,6,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,25.6,0,,72,synthetic_simulation
+2026-09-10,All Day,I11,Tea,141,141,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,25.6,1,Before service end,165,synthetic_simulation
+2026-09-10,Evening,I12,Fresh Juice,38,36,2,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,25.6,0,,36,synthetic_simulation
+2026-09-11,Breakfast,I01,Idli,95,95,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,30.4,1,Before service end,102,synthetic_simulation
+2026-09-11,Breakfast,I02,Masala Dosa,86,86,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,30.4,0,,86,synthetic_simulation
+2026-09-11,Breakfast,I03,Pongal,67,67,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,30.4,0,,67,synthetic_simulation
+2026-09-11,Lunch,I04,Veg Meals,106,106,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,30.4,1,Before service end,108,synthetic_simulation
+2026-09-11,Lunch,I05,Chicken Rice,89,81,8,0,100,52,38,3,High,0,None,Weekday,0,Sunny,30.4,0,,81,synthetic_simulation
+2026-09-11,Lunch,I06,Lemon Rice,80,69,11,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,30.4,0,,69,synthetic_simulation
+2026-09-11,Breakfast,I07,Poori,63,63,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,30.4,1,Before service end,74,synthetic_simulation
+2026-09-11,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,30.4,0,,68,synthetic_simulation
+2026-09-11,Evening,I09,Sandwich,55,55,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,30.4,1,Before service end,62,synthetic_simulation
+2026-09-11,Evening,I10,Veg Puff,73,73,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,30.4,1,Before service end,88,synthetic_simulation
+2026-09-11,All Day,I11,Tea,168,168,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,30.4,1,Before service end,182,synthetic_simulation
+2026-09-11,Evening,I12,Fresh Juice,45,41,4,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,30.4,0,,41,synthetic_simulation
+2026-09-12,Breakfast,I01,Idli,72,72,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,27.1,1,Before service end,75,synthetic_simulation
+2026-09-12,Breakfast,I02,Masala Dosa,60,58,2,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,27.1,0,,58,synthetic_simulation
+2026-09-12,Breakfast,I03,Pongal,39,39,0,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,27.1,1,Before service end,57,synthetic_simulation
+2026-09-12,Lunch,I04,Veg Meals,79,76,3,0,85,42,30,3,High,0,None,Weekend,0,Rainy,27.1,0,,76,synthetic_simulation
+2026-09-12,Lunch,I05,Chicken Rice,62,62,0,0,100,52,38,3,High,0,None,Weekend,0,Rainy,27.1,1,Before service end,67,synthetic_simulation
+2026-09-12,Lunch,I06,Lemon Rice,52,41,11,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,27.1,0,,41,synthetic_simulation
+2026-09-12,Breakfast,I07,Poori,40,40,0,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,27.1,1,Before service end,55,synthetic_simulation
+2026-09-12,Lunch,I08,Sambar Rice,53,53,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,27.1,1,Before service end,60,synthetic_simulation
+2026-09-12,Evening,I09,Sandwich,36,34,2,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,27.1,0,,34,synthetic_simulation
+2026-09-12,Evening,I10,Veg Puff,66,59,7,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,27.1,0,,59,synthetic_simulation
+2026-09-12,All Day,I11,Tea,133,133,0,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,27.1,1,Before service end,137,synthetic_simulation
+2026-09-12,Evening,I12,Fresh Juice,35,34,1,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,27.1,0,,34,synthetic_simulation
+2026-09-13,Breakfast,I01,Idli,62,62,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,28.0,1,Before service end,75,synthetic_simulation
+2026-09-13,Breakfast,I02,Masala Dosa,49,49,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,28.0,1,Before service end,53,synthetic_simulation
+2026-09-13,Breakfast,I03,Pongal,38,38,0,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,28.0,1,Before service end,47,synthetic_simulation
+2026-09-13,Lunch,I04,Veg Meals,67,67,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,28.0,1,Before service end,76,synthetic_simulation
+2026-09-13,Lunch,I05,Chicken Rice,59,59,0,0,100,52,38,3,High,0,None,Weekend,0,Rainy,28.0,1,Before service end,65,synthetic_simulation
+2026-09-13,Lunch,I06,Lemon Rice,47,47,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,28.0,1,Before service end,55,synthetic_simulation
+2026-09-13,Breakfast,I07,Poori,39,32,7,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,28.0,0,,32,synthetic_simulation
+2026-09-13,Lunch,I08,Sambar Rice,46,41,5,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,28.0,0,,41,synthetic_simulation
+2026-09-13,Evening,I09,Sandwich,36,35,1,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,28.0,0,,35,synthetic_simulation
+2026-09-13,Evening,I10,Veg Puff,49,49,0,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,28.0,0,,49,synthetic_simulation
+2026-09-13,All Day,I11,Tea,96,96,0,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,28.0,1,Before service end,113,synthetic_simulation
+2026-09-13,Evening,I12,Fresh Juice,31,24,7,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,28.0,0,,24,synthetic_simulation
+2026-09-14,Breakfast,I01,Idli,92,66,26,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,32.3,0,,66,synthetic_simulation
+2026-09-14,Breakfast,I02,Masala Dosa,76,75,1,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,32.3,0,,75,synthetic_simulation
+2026-09-14,Breakfast,I03,Pongal,51,51,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,32.3,1,Before service end,71,synthetic_simulation
+2026-09-14,Lunch,I04,Veg Meals,101,91,10,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,32.3,0,,91,synthetic_simulation
+2026-09-14,Lunch,I05,Chicken Rice,88,65,23,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,32.3,0,,65,synthetic_simulation
+2026-09-14,Lunch,I06,Lemon Rice,67,67,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,32.3,0,,67,synthetic_simulation
+2026-09-14,Breakfast,I07,Poori,59,53,6,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,32.3,0,,53,synthetic_simulation
+2026-09-14,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,32.3,1,Before service end,77,synthetic_simulation
+2026-09-14,Evening,I09,Sandwich,50,50,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,32.3,1,Before service end,51,synthetic_simulation
+2026-09-14,Evening,I10,Veg Puff,75,68,7,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,32.3,0,,68,synthetic_simulation
+2026-09-14,All Day,I11,Tea,152,147,5,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,32.3,0,,147,synthetic_simulation
+2026-09-14,Evening,I12,Fresh Juice,40,40,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,32.3,1,Before service end,49,synthetic_simulation
+2026-09-15,Breakfast,I01,Idli,88,86,2,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,34.3,0,,86,synthetic_simulation
+2026-09-15,Breakfast,I02,Masala Dosa,81,79,2,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,34.3,0,,79,synthetic_simulation
+2026-09-15,Breakfast,I03,Pongal,67,62,5,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,34.3,0,,62,synthetic_simulation
+2026-09-15,Lunch,I04,Veg Meals,107,107,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,34.3,1,Before service end,112,synthetic_simulation
+2026-09-15,Lunch,I05,Chicken Rice,96,89,7,0,100,52,38,3,High,0,None,Weekday,0,Sunny,34.3,0,,89,synthetic_simulation
+2026-09-15,Lunch,I06,Lemon Rice,57,57,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,34.3,1,Before service end,65,synthetic_simulation
+2026-09-15,Breakfast,I07,Poori,56,56,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,34.3,1,Before service end,70,synthetic_simulation
+2026-09-15,Lunch,I08,Sambar Rice,76,72,4,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,34.3,0,,72,synthetic_simulation
+2026-09-15,Evening,I09,Sandwich,46,42,4,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,34.3,0,,42,synthetic_simulation
+2026-09-15,Evening,I10,Veg Puff,74,64,10,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,34.3,0,,64,synthetic_simulation
+2026-09-15,All Day,I11,Tea,159,159,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,34.3,1,Before service end,164,synthetic_simulation
+2026-09-15,Evening,I12,Fresh Juice,40,40,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,34.3,1,Before service end,47,synthetic_simulation
+2026-09-16,Breakfast,I01,Idli,94,94,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,27.1,0,,94,synthetic_simulation
+2026-09-16,Breakfast,I02,Masala Dosa,76,76,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,27.1,1,Before service end,82,synthetic_simulation
+2026-09-16,Breakfast,I03,Pongal,61,61,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,27.1,1,Before service end,67,synthetic_simulation
+2026-09-16,Lunch,I04,Veg Meals,94,94,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,27.1,1,Before service end,107,synthetic_simulation
+2026-09-16,Lunch,I05,Chicken Rice,82,80,2,0,100,52,38,3,High,0,None,Weekday,0,Rainy,27.1,0,,80,synthetic_simulation
+2026-09-16,Lunch,I06,Lemon Rice,63,63,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,27.1,1,Before service end,72,synthetic_simulation
+2026-09-16,Breakfast,I07,Poori,56,56,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,27.1,1,Before service end,62,synthetic_simulation
+2026-09-16,Lunch,I08,Sambar Rice,73,69,4,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,27.1,0,,69,synthetic_simulation
+2026-09-16,Evening,I09,Sandwich,45,33,12,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,27.1,0,,33,synthetic_simulation
+2026-09-16,Evening,I10,Veg Puff,64,64,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,27.1,0,,64,synthetic_simulation
+2026-09-16,All Day,I11,Tea,159,150,9,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,27.1,0,,150,synthetic_simulation
+2026-09-16,Evening,I12,Fresh Juice,44,37,7,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,27.1,0,,37,synthetic_simulation
+2026-09-17,Breakfast,I01,Idli,96,89,7,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,33.9,0,,89,synthetic_simulation
+2026-09-17,Breakfast,I02,Masala Dosa,68,68,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,33.9,1,Before service end,74,synthetic_simulation
+2026-09-17,Breakfast,I03,Pongal,52,52,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,33.9,1,Before service end,55,synthetic_simulation
+2026-09-17,Lunch,I04,Veg Meals,93,86,7,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,33.9,0,,86,synthetic_simulation
+2026-09-17,Lunch,I05,Chicken Rice,87,87,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,33.9,0,,87,synthetic_simulation
+2026-09-17,Lunch,I06,Lemon Rice,64,52,12,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,33.9,0,,52,synthetic_simulation
+2026-09-17,Breakfast,I07,Poori,57,49,8,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,33.9,0,,49,synthetic_simulation
+2026-09-17,Lunch,I08,Sambar Rice,58,58,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,33.9,1,Before service end,66,synthetic_simulation
+2026-09-17,Evening,I09,Sandwich,46,46,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,33.9,1,Before service end,54,synthetic_simulation
+2026-09-17,Evening,I10,Veg Puff,68,68,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,33.9,1,Before service end,70,synthetic_simulation
+2026-09-17,All Day,I11,Tea,149,136,13,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,33.9,0,,136,synthetic_simulation
+2026-09-17,Evening,I12,Fresh Juice,43,42,1,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,33.9,0,,42,synthetic_simulation
+2026-09-18,Breakfast,I01,Idli,88,88,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,33.9,1,Before service end,96,synthetic_simulation
+2026-09-18,Breakfast,I02,Masala Dosa,79,79,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,33.9,1,Before service end,92,synthetic_simulation
+2026-09-18,Breakfast,I03,Pongal,67,67,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,33.9,1,Before service end,75,synthetic_simulation
+2026-09-18,Lunch,I04,Veg Meals,109,106,3,0,85,42,30,3,High,0,None,Weekday,0,Sunny,33.9,0,,106,synthetic_simulation
+2026-09-18,Lunch,I05,Chicken Rice,100,100,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,33.9,1,Before service end,109,synthetic_simulation
+2026-09-18,Lunch,I06,Lemon Rice,70,70,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,33.9,1,Before service end,71,synthetic_simulation
+2026-09-18,Breakfast,I07,Poori,58,58,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,33.9,1,Before service end,71,synthetic_simulation
+2026-09-18,Lunch,I08,Sambar Rice,74,74,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,33.9,1,Before service end,78,synthetic_simulation
+2026-09-18,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,33.9,1,Before service end,57,synthetic_simulation
+2026-09-18,Evening,I10,Veg Puff,71,68,3,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,33.9,0,,68,synthetic_simulation
+2026-09-18,All Day,I11,Tea,157,143,14,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,33.9,0,,143,synthetic_simulation
+2026-09-18,Evening,I12,Fresh Juice,53,46,7,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,33.9,0,,46,synthetic_simulation
+2026-09-19,Breakfast,I01,Idli,74,74,0,0,25,9,12,4,Low,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,98,synthetic_simulation
+2026-09-19,Breakfast,I02,Masala Dosa,63,63,0,0,55,22,20,3,Medium,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,129,synthetic_simulation
+2026-09-19,Breakfast,I03,Pongal,49,49,0,0,35,14,13,4,Low,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,66,synthetic_simulation
+2026-09-19,Lunch,I04,Veg Meals,76,76,0,0,85,42,30,3,High,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,114,synthetic_simulation
+2026-09-19,Lunch,I05,Chicken Rice,80,80,0,0,100,52,38,3,High,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,83,synthetic_simulation
+2026-09-19,Lunch,I06,Lemon Rice,59,59,0,0,55,22,18,4,Medium,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,68,synthetic_simulation
+2026-09-19,Breakfast,I07,Poori,50,50,0,0,40,16,15,3,Medium,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,59,synthetic_simulation
+2026-09-19,Lunch,I08,Sambar Rice,57,57,0,0,60,25,20,4,Medium,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,70,synthetic_simulation
+2026-09-19,Evening,I09,Sandwich,43,43,0,0,45,18,16,5,Medium,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,46,synthetic_simulation
+2026-09-19,Evening,I10,Veg Puff,67,67,0,0,25,10,10,8,Low,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,71,synthetic_simulation
+2026-09-19,All Day,I11,Tea,129,129,0,0,12,4,6,2,Low,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,175,synthetic_simulation
+2026-09-19,Evening,I12,Fresh Juice,38,38,0,0,35,15,12,2,Low,1,Campus event,Weekend,0,Sunny,28.9,1,Before service end,43,synthetic_simulation
+2026-09-20,Breakfast,I01,Idli,62,50,12,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,33.1,0,,50,synthetic_simulation
+2026-09-20,Breakfast,I02,Masala Dosa,46,40,6,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,33.1,0,,40,synthetic_simulation
+2026-09-20,Breakfast,I03,Pongal,44,44,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,33.1,1,Before service end,49,synthetic_simulation
+2026-09-20,Lunch,I04,Veg Meals,61,61,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,33.1,1,Before service end,64,synthetic_simulation
+2026-09-20,Lunch,I05,Chicken Rice,54,37,17,0,100,52,38,3,High,0,None,Weekend,0,Sunny,33.1,0,,37,synthetic_simulation
+2026-09-20,Lunch,I06,Lemon Rice,46,46,0,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,33.1,1,Before service end,59,synthetic_simulation
+2026-09-20,Breakfast,I07,Poori,41,38,3,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,33.1,0,,38,synthetic_simulation
+2026-09-20,Lunch,I08,Sambar Rice,47,39,8,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,33.1,0,,39,synthetic_simulation
+2026-09-20,Evening,I09,Sandwich,34,34,0,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,33.1,1,Before service end,36,synthetic_simulation
+2026-09-20,Evening,I10,Veg Puff,55,55,0,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,33.1,1,Before service end,59,synthetic_simulation
+2026-09-20,All Day,I11,Tea,99,99,0,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,33.1,1,Before service end,115,synthetic_simulation
+2026-09-20,Evening,I12,Fresh Juice,34,34,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,33.1,0,,34,synthetic_simulation
+2026-09-21,Breakfast,I01,Idli,89,89,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,29.0,1,Before service end,106,synthetic_simulation
+2026-09-21,Breakfast,I02,Masala Dosa,71,71,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,29.0,1,Before service end,87,synthetic_simulation
+2026-09-21,Breakfast,I03,Pongal,60,60,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,29.0,1,Before service end,71,synthetic_simulation
+2026-09-21,Lunch,I04,Veg Meals,108,102,6,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,29.0,0,,102,synthetic_simulation
+2026-09-21,Lunch,I05,Chicken Rice,74,74,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,29.0,1,Before service end,77,synthetic_simulation
+2026-09-21,Lunch,I06,Lemon Rice,65,61,4,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,29.0,0,,61,synthetic_simulation
+2026-09-21,Breakfast,I07,Poori,59,46,13,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,29.0,0,,46,synthetic_simulation
+2026-09-21,Lunch,I08,Sambar Rice,73,64,9,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,29.0,0,,64,synthetic_simulation
+2026-09-21,Evening,I09,Sandwich,46,36,10,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,29.0,0,,36,synthetic_simulation
+2026-09-21,Evening,I10,Veg Puff,71,61,10,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,29.0,0,,61,synthetic_simulation
+2026-09-21,All Day,I11,Tea,146,146,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,29.0,1,Before service end,155,synthetic_simulation
+2026-09-21,Evening,I12,Fresh Juice,42,42,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,29.0,0,,42,synthetic_simulation
+2026-09-22,Breakfast,I01,Idli,98,98,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,28.8,1,Before service end,103,synthetic_simulation
+2026-09-22,Breakfast,I02,Masala Dosa,79,79,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,28.8,1,Before service end,81,synthetic_simulation
+2026-09-22,Breakfast,I03,Pongal,70,65,5,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,28.8,0,,65,synthetic_simulation
+2026-09-22,Lunch,I04,Veg Meals,99,99,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,28.8,1,Before service end,102,synthetic_simulation
+2026-09-22,Lunch,I05,Chicken Rice,77,77,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,28.8,0,,77,synthetic_simulation
+2026-09-22,Lunch,I06,Lemon Rice,62,57,5,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,28.8,0,,57,synthetic_simulation
+2026-09-22,Breakfast,I07,Poori,60,59,1,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,28.8,0,,59,synthetic_simulation
+2026-09-22,Lunch,I08,Sambar Rice,66,66,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,28.8,1,Before service end,72,synthetic_simulation
+2026-09-22,Evening,I09,Sandwich,54,54,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,28.8,1,Before service end,57,synthetic_simulation
+2026-09-22,Evening,I10,Veg Puff,75,75,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,28.8,1,Before service end,78,synthetic_simulation
+2026-09-22,All Day,I11,Tea,156,156,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,28.8,1,Before service end,167,synthetic_simulation
+2026-09-22,Evening,I12,Fresh Juice,44,37,7,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,28.8,0,,37,synthetic_simulation
+2026-09-23,Breakfast,I01,Idli,82,82,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,29.0,1,Before service end,95,synthetic_simulation
+2026-09-23,Breakfast,I02,Masala Dosa,81,81,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,29.0,1,Before service end,89,synthetic_simulation
+2026-09-23,Breakfast,I03,Pongal,62,60,2,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,29.0,0,,60,synthetic_simulation
+2026-09-23,Lunch,I04,Veg Meals,91,72,19,0,85,42,30,3,High,0,None,Weekday,0,Sunny,29.0,0,,72,synthetic_simulation
+2026-09-23,Lunch,I05,Chicken Rice,75,75,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,29.0,1,Before service end,80,synthetic_simulation
+2026-09-23,Lunch,I06,Lemon Rice,73,71,2,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,29.0,0,,71,synthetic_simulation
+2026-09-23,Breakfast,I07,Poori,54,50,4,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,29.0,0,,50,synthetic_simulation
+2026-09-23,Lunch,I08,Sambar Rice,76,72,4,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,29.0,0,,72,synthetic_simulation
+2026-09-23,Evening,I09,Sandwich,51,43,8,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,29.0,0,,43,synthetic_simulation
+2026-09-23,Evening,I10,Veg Puff,68,68,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,29.0,1,Before service end,96,synthetic_simulation
+2026-09-23,All Day,I11,Tea,146,130,16,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,29.0,0,,130,synthetic_simulation
+2026-09-23,Evening,I12,Fresh Juice,46,42,4,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,29.0,0,,42,synthetic_simulation
+2026-09-24,Breakfast,I01,Idli,84,84,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,27.1,1,Before service end,95,synthetic_simulation
+2026-09-24,Breakfast,I02,Masala Dosa,69,69,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,27.1,1,Before service end,85,synthetic_simulation
+2026-09-24,Breakfast,I03,Pongal,60,55,5,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,27.1,0,,55,synthetic_simulation
+2026-09-24,Lunch,I04,Veg Meals,98,98,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,27.1,1,Before service end,106,synthetic_simulation
+2026-09-24,Lunch,I05,Chicken Rice,81,64,17,0,100,52,38,3,High,0,None,Weekday,0,Sunny,27.1,0,,64,synthetic_simulation
+2026-09-24,Lunch,I06,Lemon Rice,63,55,8,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,27.1,0,,55,synthetic_simulation
+2026-09-24,Breakfast,I07,Poori,57,47,10,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,27.1,0,,47,synthetic_simulation
+2026-09-24,Lunch,I08,Sambar Rice,60,60,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,27.1,1,Before service end,61,synthetic_simulation
+2026-09-24,Evening,I09,Sandwich,49,49,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,27.1,1,Before service end,53,synthetic_simulation
+2026-09-24,Evening,I10,Veg Puff,82,70,12,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,27.1,0,,70,synthetic_simulation
+2026-09-24,All Day,I11,Tea,145,140,5,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,27.1,0,,140,synthetic_simulation
+2026-09-24,Evening,I12,Fresh Juice,40,40,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,27.1,1,Before service end,44,synthetic_simulation
+2026-09-25,Breakfast,I01,Idli,108,96,12,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,29.8,0,,96,synthetic_simulation
+2026-09-25,Breakfast,I02,Masala Dosa,67,67,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,29.8,1,Before service end,72,synthetic_simulation
+2026-09-25,Breakfast,I03,Pongal,77,77,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,29.8,1,Before service end,79,synthetic_simulation
+2026-09-25,Lunch,I04,Veg Meals,92,92,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,29.8,1,Before service end,103,synthetic_simulation
+2026-09-25,Lunch,I05,Chicken Rice,86,86,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,29.8,0,,86,synthetic_simulation
+2026-09-25,Lunch,I06,Lemon Rice,64,64,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,29.8,1,Before service end,69,synthetic_simulation
+2026-09-25,Breakfast,I07,Poori,64,64,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,29.8,1,Before service end,67,synthetic_simulation
+2026-09-25,Lunch,I08,Sambar Rice,78,62,16,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,29.8,0,,62,synthetic_simulation
+2026-09-25,Evening,I09,Sandwich,54,54,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,29.8,1,Before service end,68,synthetic_simulation
+2026-09-25,Evening,I10,Veg Puff,82,81,1,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,29.8,0,,81,synthetic_simulation
+2026-09-25,All Day,I11,Tea,143,143,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,29.8,1,Before service end,178,synthetic_simulation
+2026-09-25,Evening,I12,Fresh Juice,46,46,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,29.8,1,Before service end,49,synthetic_simulation
+2026-09-26,Breakfast,I01,Idli,67,67,0,0,25,9,12,4,Low,0,None,Weekend,1,Cloudy,30.6,1,Before service end,104,synthetic_simulation
+2026-09-26,Breakfast,I02,Masala Dosa,60,60,0,0,55,22,20,3,Medium,0,None,Weekend,1,Cloudy,30.6,1,Before service end,76,synthetic_simulation
+2026-09-26,Breakfast,I03,Pongal,48,48,0,0,35,14,13,4,Low,0,None,Weekend,1,Cloudy,30.6,1,Before service end,51,synthetic_simulation
+2026-09-26,Lunch,I04,Veg Meals,76,76,0,0,85,42,30,3,High,0,None,Weekend,1,Cloudy,30.6,1,Before service end,108,synthetic_simulation
+2026-09-26,Lunch,I05,Chicken Rice,64,62,2,0,100,52,38,3,High,0,None,Weekend,1,Cloudy,30.6,0,,62,synthetic_simulation
+2026-09-26,Lunch,I06,Lemon Rice,50,50,0,0,55,22,18,4,Medium,0,None,Weekend,1,Cloudy,30.6,1,Before service end,55,synthetic_simulation
+2026-09-26,Breakfast,I07,Poori,40,40,0,0,40,16,15,3,Medium,0,None,Weekend,1,Cloudy,30.6,1,Before service end,54,synthetic_simulation
+2026-09-26,Lunch,I08,Sambar Rice,56,53,3,0,60,25,20,4,Medium,0,None,Weekend,1,Cloudy,30.6,0,,53,synthetic_simulation
+2026-09-26,Evening,I09,Sandwich,32,32,0,0,45,18,16,5,Medium,0,None,Weekend,1,Cloudy,30.6,1,Before service end,45,synthetic_simulation
+2026-09-26,Evening,I10,Veg Puff,62,62,0,0,25,10,10,8,Low,0,None,Weekend,1,Cloudy,30.6,1,Before service end,80,synthetic_simulation
+2026-09-26,All Day,I11,Tea,108,108,0,0,12,4,6,2,Low,0,None,Weekend,1,Cloudy,30.6,1,Before service end,131,synthetic_simulation
+2026-09-26,Evening,I12,Fresh Juice,35,35,0,0,35,15,12,2,Low,0,None,Weekend,1,Cloudy,30.6,1,Before service end,46,synthetic_simulation
+2026-09-27,Breakfast,I01,Idli,65,65,0,0,25,9,12,4,Low,0,None,Weekend,1,Rainy,27.8,1,Before service end,86,synthetic_simulation
+2026-09-27,Breakfast,I02,Masala Dosa,55,55,0,0,55,22,20,3,Medium,0,None,Weekend,1,Rainy,27.8,1,Before service end,61,synthetic_simulation
+2026-09-27,Breakfast,I03,Pongal,45,45,0,0,35,14,13,4,Low,0,None,Weekend,1,Rainy,27.8,1,Before service end,54,synthetic_simulation
+2026-09-27,Lunch,I04,Veg Meals,66,66,0,0,85,42,30,3,High,0,None,Weekend,1,Rainy,27.8,1,Before service end,77,synthetic_simulation
+2026-09-27,Lunch,I05,Chicken Rice,59,59,0,0,100,52,38,3,High,0,None,Weekend,1,Rainy,27.8,1,Before service end,64,synthetic_simulation
+2026-09-27,Lunch,I06,Lemon Rice,43,43,0,0,55,22,18,4,Medium,0,None,Weekend,1,Rainy,27.8,1,Before service end,64,synthetic_simulation
+2026-09-27,Breakfast,I07,Poori,40,40,0,0,40,16,15,3,Medium,0,None,Weekend,1,Rainy,27.8,1,Before service end,45,synthetic_simulation
+2026-09-27,Lunch,I08,Sambar Rice,51,51,0,0,60,25,20,4,Medium,0,None,Weekend,1,Rainy,27.8,1,Before service end,56,synthetic_simulation
+2026-09-27,Evening,I09,Sandwich,33,26,7,0,45,18,16,5,Medium,0,None,Weekend,1,Rainy,27.8,0,,26,synthetic_simulation
+2026-09-27,Evening,I10,Veg Puff,45,45,0,0,25,10,10,8,Low,0,None,Weekend,1,Rainy,27.8,1,Before service end,58,synthetic_simulation
+2026-09-27,All Day,I11,Tea,98,98,0,0,12,4,6,2,Low,0,None,Weekend,1,Rainy,27.8,1,Before service end,119,synthetic_simulation
+2026-09-27,Evening,I12,Fresh Juice,33,31,2,0,35,15,12,2,Low,0,None,Weekend,1,Rainy,27.8,0,,31,synthetic_simulation
+2026-09-28,Breakfast,I01,Idli,96,96,0,0,25,9,12,4,Low,0,None,Weekday,1,Sunny,28.7,1,Before service end,108,synthetic_simulation
+2026-09-28,Breakfast,I02,Masala Dosa,69,69,0,0,55,22,20,3,Medium,0,None,Weekday,1,Sunny,28.7,1,Before service end,78,synthetic_simulation
+2026-09-28,Breakfast,I03,Pongal,58,58,0,0,35,14,13,4,Low,0,None,Weekday,1,Sunny,28.7,1,Before service end,76,synthetic_simulation
+2026-09-28,Lunch,I04,Veg Meals,97,97,0,0,85,42,30,3,High,0,None,Weekday,1,Sunny,28.7,1,Before service end,126,synthetic_simulation
+2026-09-28,Lunch,I05,Chicken Rice,74,74,0,0,100,52,38,3,High,0,None,Weekday,1,Sunny,28.7,1,Before service end,104,synthetic_simulation
+2026-09-28,Lunch,I06,Lemon Rice,62,62,0,0,55,22,18,4,Medium,0,None,Weekday,1,Sunny,28.7,1,Before service end,76,synthetic_simulation
+2026-09-28,Breakfast,I07,Poori,50,50,0,0,40,16,15,3,Medium,0,None,Weekday,1,Sunny,28.7,1,Before service end,58,synthetic_simulation
+2026-09-28,Lunch,I08,Sambar Rice,66,66,0,0,60,25,20,4,Medium,0,None,Weekday,1,Sunny,28.7,1,Before service end,88,synthetic_simulation
+2026-09-28,Evening,I09,Sandwich,49,49,0,0,45,18,16,5,Medium,0,None,Weekday,1,Sunny,28.7,1,Before service end,52,synthetic_simulation
+2026-09-28,Evening,I10,Veg Puff,63,63,0,0,25,10,10,8,Low,0,None,Weekday,1,Sunny,28.7,1,Before service end,104,synthetic_simulation
+2026-09-28,All Day,I11,Tea,138,138,0,0,12,4,6,2,Low,0,None,Weekday,1,Sunny,28.7,1,Before service end,147,synthetic_simulation
+2026-09-28,Evening,I12,Fresh Juice,44,44,0,0,35,15,12,2,Low,0,None,Weekday,1,Sunny,28.7,1,Before service end,61,synthetic_simulation
+2026-09-29,Breakfast,I01,Idli,96,89,7,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,24.5,0,,89,synthetic_simulation
+2026-09-29,Breakfast,I02,Masala Dosa,79,79,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,24.5,0,,79,synthetic_simulation
+2026-09-29,Breakfast,I03,Pongal,63,62,1,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,24.5,0,,62,synthetic_simulation
+2026-09-29,Lunch,I04,Veg Meals,106,105,1,0,85,42,30,3,High,0,None,Weekday,0,Rainy,24.5,0,,105,synthetic_simulation
+2026-09-29,Lunch,I05,Chicken Rice,73,73,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,24.5,1,Before service end,93,synthetic_simulation
+2026-09-29,Lunch,I06,Lemon Rice,70,49,21,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,24.5,0,,49,synthetic_simulation
+2026-09-29,Breakfast,I07,Poori,54,54,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,24.5,1,Before service end,68,synthetic_simulation
+2026-09-29,Lunch,I08,Sambar Rice,70,56,14,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,24.5,0,,56,synthetic_simulation
+2026-09-29,Evening,I09,Sandwich,57,50,7,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,24.5,0,,50,synthetic_simulation
+2026-09-29,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,24.5,1,Before service end,85,synthetic_simulation
+2026-09-29,All Day,I11,Tea,154,151,3,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,24.5,0,,151,synthetic_simulation
+2026-09-29,Evening,I12,Fresh Juice,41,38,3,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,24.5,0,,38,synthetic_simulation
+2026-09-30,Breakfast,I01,Idli,86,86,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,34.9,1,Before service end,107,synthetic_simulation
+2026-09-30,Breakfast,I02,Masala Dosa,78,78,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,34.9,1,Before service end,85,synthetic_simulation
+2026-09-30,Breakfast,I03,Pongal,66,65,1,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,34.9,0,,65,synthetic_simulation
+2026-09-30,Lunch,I04,Veg Meals,104,104,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,34.9,1,Before service end,109,synthetic_simulation
+2026-09-30,Lunch,I05,Chicken Rice,83,83,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,34.9,1,Before service end,90,synthetic_simulation
+2026-09-30,Lunch,I06,Lemon Rice,65,52,13,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,34.9,0,,52,synthetic_simulation
+2026-09-30,Breakfast,I07,Poori,52,52,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,34.9,1,Before service end,55,synthetic_simulation
+2026-09-30,Lunch,I08,Sambar Rice,77,77,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,34.9,1,Before service end,85,synthetic_simulation
+2026-09-30,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,34.9,1,Before service end,60,synthetic_simulation
+2026-09-30,Evening,I10,Veg Puff,77,77,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,34.9,1,Before service end,92,synthetic_simulation
+2026-09-30,All Day,I11,Tea,139,139,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,34.9,1,Before service end,159,synthetic_simulation
+2026-09-30,Evening,I12,Fresh Juice,44,44,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,34.9,1,Before service end,47,synthetic_simulation
+2026-10-01,Breakfast,I01,Idli,99,96,3,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,26.9,0,,96,synthetic_simulation
+2026-10-01,Breakfast,I02,Masala Dosa,72,72,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,26.9,1,Before service end,82,synthetic_simulation
+2026-10-01,Breakfast,I03,Pongal,58,58,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,26.9,1,Before service end,61,synthetic_simulation
+2026-10-01,Lunch,I04,Veg Meals,88,88,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,26.9,1,Before service end,95,synthetic_simulation
+2026-10-01,Lunch,I05,Chicken Rice,74,74,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,26.9,1,Before service end,79,synthetic_simulation
+2026-10-01,Lunch,I06,Lemon Rice,64,54,10,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,26.9,0,,54,synthetic_simulation
+2026-10-01,Breakfast,I07,Poori,48,48,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,26.9,1,Before service end,59,synthetic_simulation
+2026-10-01,Lunch,I08,Sambar Rice,71,67,4,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,26.9,0,,67,synthetic_simulation
+2026-10-01,Evening,I09,Sandwich,51,48,3,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,26.9,0,,48,synthetic_simulation
+2026-10-01,Evening,I10,Veg Puff,70,70,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,26.9,1,Before service end,76,synthetic_simulation
+2026-10-01,All Day,I11,Tea,148,139,9,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,26.9,0,,139,synthetic_simulation
+2026-10-01,Evening,I12,Fresh Juice,46,39,7,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,26.9,0,,39,synthetic_simulation
+2026-10-02,Breakfast,I01,Idli,96,86,10,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,30.7,0,,86,synthetic_simulation
+2026-10-02,Breakfast,I02,Masala Dosa,79,79,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,30.7,1,Before service end,85,synthetic_simulation
+2026-10-02,Breakfast,I03,Pongal,66,62,4,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,30.7,0,,62,synthetic_simulation
+2026-10-02,Lunch,I04,Veg Meals,102,102,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,30.7,1,Before service end,103,synthetic_simulation
+2026-10-02,Lunch,I05,Chicken Rice,85,85,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,30.7,1,Before service end,93,synthetic_simulation
+2026-10-02,Lunch,I06,Lemon Rice,71,71,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,30.7,1,Before service end,73,synthetic_simulation
+2026-10-02,Breakfast,I07,Poori,60,55,5,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,30.7,0,,55,synthetic_simulation
+2026-10-02,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,30.7,1,Before service end,89,synthetic_simulation
+2026-10-02,Evening,I09,Sandwich,47,41,6,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,30.7,0,,41,synthetic_simulation
+2026-10-02,Evening,I10,Veg Puff,83,83,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,30.7,1,Before service end,85,synthetic_simulation
+2026-10-02,All Day,I11,Tea,176,165,11,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,30.7,0,,165,synthetic_simulation
+2026-10-02,Evening,I12,Fresh Juice,48,33,15,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,30.7,0,,33,synthetic_simulation
+2026-10-03,Breakfast,I01,Idli,68,68,0,0,25,9,12,4,Low,0,None,Weekend,0,Cloudy,28.5,1,Before service end,71,synthetic_simulation
+2026-10-03,Breakfast,I02,Masala Dosa,58,54,4,0,55,22,20,3,Medium,0,None,Weekend,0,Cloudy,28.5,0,,54,synthetic_simulation
+2026-10-03,Breakfast,I03,Pongal,54,54,0,0,35,14,13,4,Low,0,None,Weekend,0,Cloudy,28.5,1,Before service end,57,synthetic_simulation
+2026-10-03,Lunch,I04,Veg Meals,88,77,11,0,85,42,30,3,High,0,None,Weekend,0,Cloudy,28.5,0,,77,synthetic_simulation
+2026-10-03,Lunch,I05,Chicken Rice,72,66,6,0,100,52,38,3,High,0,None,Weekend,0,Cloudy,28.5,0,,66,synthetic_simulation
+2026-10-03,Lunch,I06,Lemon Rice,51,51,0,0,55,22,18,4,Medium,0,None,Weekend,0,Cloudy,28.5,1,Before service end,52,synthetic_simulation
+2026-10-03,Breakfast,I07,Poori,55,48,7,0,40,16,15,3,Medium,0,None,Weekend,0,Cloudy,28.5,0,,48,synthetic_simulation
+2026-10-03,Lunch,I08,Sambar Rice,51,51,0,0,60,25,20,4,Medium,0,None,Weekend,0,Cloudy,28.5,1,Before service end,61,synthetic_simulation
+2026-10-03,Evening,I09,Sandwich,38,38,0,0,45,18,16,5,Medium,0,None,Weekend,0,Cloudy,28.5,1,Before service end,45,synthetic_simulation
+2026-10-03,Evening,I10,Veg Puff,65,59,6,0,25,10,10,8,Low,0,None,Weekend,0,Cloudy,28.5,0,,59,synthetic_simulation
+2026-10-03,All Day,I11,Tea,121,121,0,0,12,4,6,2,Low,0,None,Weekend,0,Cloudy,28.5,1,Before service end,123,synthetic_simulation
+2026-10-03,Evening,I12,Fresh Juice,35,35,0,0,35,15,12,2,Low,0,None,Weekend,0,Cloudy,28.5,0,,35,synthetic_simulation
+2026-10-04,Breakfast,I01,Idli,59,59,0,0,25,9,12,4,Low,0,None,Weekend,0,Cloudy,26.7,1,Before service end,70,synthetic_simulation
+2026-10-04,Breakfast,I02,Masala Dosa,52,44,8,0,55,22,20,3,Medium,0,None,Weekend,0,Cloudy,26.7,0,,44,synthetic_simulation
+2026-10-04,Breakfast,I03,Pongal,40,40,0,0,35,14,13,4,Low,0,None,Weekend,0,Cloudy,26.7,1,Before service end,43,synthetic_simulation
+2026-10-04,Lunch,I04,Veg Meals,62,62,0,0,85,42,30,3,High,0,None,Weekend,0,Cloudy,26.7,1,Before service end,77,synthetic_simulation
+2026-10-04,Lunch,I05,Chicken Rice,54,54,0,0,100,52,38,3,High,0,None,Weekend,0,Cloudy,26.7,1,Before service end,55,synthetic_simulation
+2026-10-04,Lunch,I06,Lemon Rice,46,46,0,0,55,22,18,4,Medium,0,None,Weekend,0,Cloudy,26.7,0,,46,synthetic_simulation
+2026-10-04,Breakfast,I07,Poori,42,36,6,0,40,16,15,3,Medium,0,None,Weekend,0,Cloudy,26.7,0,,36,synthetic_simulation
+2026-10-04,Lunch,I08,Sambar Rice,41,41,0,0,60,25,20,4,Medium,0,None,Weekend,0,Cloudy,26.7,1,Before service end,49,synthetic_simulation
+2026-10-04,Evening,I09,Sandwich,35,27,8,0,45,18,16,5,Medium,0,None,Weekend,0,Cloudy,26.7,0,,27,synthetic_simulation
+2026-10-04,Evening,I10,Veg Puff,53,53,0,0,25,10,10,8,Low,0,None,Weekend,0,Cloudy,26.7,0,,53,synthetic_simulation
+2026-10-04,All Day,I11,Tea,106,106,0,0,12,4,6,2,Low,0,None,Weekend,0,Cloudy,26.7,1,Before service end,107,synthetic_simulation
+2026-10-04,Evening,I12,Fresh Juice,28,28,0,0,35,15,12,2,Low,0,None,Weekend,0,Cloudy,26.7,1,Before service end,35,synthetic_simulation
+2026-10-05,Breakfast,I01,Idli,98,98,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,24.6,1,Before service end,102,synthetic_simulation
+2026-10-05,Breakfast,I02,Masala Dosa,61,61,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,24.6,1,Before service end,72,synthetic_simulation
+2026-10-05,Breakfast,I03,Pongal,56,49,7,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,24.6,0,,49,synthetic_simulation
+2026-10-05,Lunch,I04,Veg Meals,94,93,1,0,85,42,30,3,High,0,None,Weekday,0,Rainy,24.6,0,,93,synthetic_simulation
+2026-10-05,Lunch,I05,Chicken Rice,78,78,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,24.6,1,Before service end,82,synthetic_simulation
+2026-10-05,Lunch,I06,Lemon Rice,60,60,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,24.6,1,Before service end,73,synthetic_simulation
+2026-10-05,Breakfast,I07,Poori,58,52,6,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,24.6,0,,52,synthetic_simulation
+2026-10-05,Lunch,I08,Sambar Rice,69,57,12,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,24.6,0,,57,synthetic_simulation
+2026-10-05,Evening,I09,Sandwich,48,44,4,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,24.6,0,,44,synthetic_simulation
+2026-10-05,Evening,I10,Veg Puff,72,72,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,24.6,1,Before service end,93,synthetic_simulation
+2026-10-05,All Day,I11,Tea,146,146,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,24.6,1,Before service end,203,synthetic_simulation
+2026-10-05,Evening,I12,Fresh Juice,43,32,11,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,24.6,0,,32,synthetic_simulation
+2026-10-06,Breakfast,I01,Idli,97,97,0,0,25,9,12,4,Low,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,108,synthetic_simulation
+2026-10-06,Breakfast,I02,Masala Dosa,82,73,9,0,55,22,20,3,Medium,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,73,synthetic_simulation
+2026-10-06,Breakfast,I03,Pongal,68,68,0,0,35,14,13,4,Low,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,72,synthetic_simulation
+2026-10-06,Lunch,I04,Veg Meals,110,110,0,0,85,42,30,3,High,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,110,synthetic_simulation
+2026-10-06,Lunch,I05,Chicken Rice,81,66,15,0,100,52,38,3,High,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,66,synthetic_simulation
+2026-10-06,Lunch,I06,Lemon Rice,66,61,5,0,55,22,18,4,Medium,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,61,synthetic_simulation
+2026-10-06,Breakfast,I07,Poori,58,56,2,0,40,16,15,3,Medium,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,56,synthetic_simulation
+2026-10-06,Lunch,I08,Sambar Rice,69,69,0,0,60,25,20,4,Medium,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,88,synthetic_simulation
+2026-10-06,Evening,I09,Sandwich,50,47,3,0,45,18,16,5,Medium,0,Cancelled campus fest,Weekday,0,Rainy,25.3,0,,47,synthetic_simulation
+2026-10-06,Evening,I10,Veg Puff,78,78,0,0,25,10,10,8,Low,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,82,synthetic_simulation
+2026-10-06,All Day,I11,Tea,166,166,0,0,12,4,6,2,Low,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,179,synthetic_simulation
+2026-10-06,Evening,I12,Fresh Juice,45,45,0,0,35,15,12,2,Low,0,Cancelled campus fest,Weekday,0,Rainy,25.3,1,Before service end,47,synthetic_simulation
+2026-10-07,Breakfast,I01,Idli,98,93,5,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,28.5,0,,93,synthetic_simulation
+2026-10-07,Breakfast,I02,Masala Dosa,76,76,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,28.5,1,Before service end,85,synthetic_simulation
+2026-10-07,Breakfast,I03,Pongal,62,62,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,28.5,1,Before service end,69,synthetic_simulation
+2026-10-07,Lunch,I04,Veg Meals,101,101,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,28.5,1,Before service end,117,synthetic_simulation
+2026-10-07,Lunch,I05,Chicken Rice,83,80,3,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,28.5,0,,80,synthetic_simulation
+2026-10-07,Lunch,I06,Lemon Rice,66,43,23,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,28.5,0,,43,synthetic_simulation
+2026-10-07,Breakfast,I07,Poori,50,33,17,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,28.5,0,,33,synthetic_simulation
+2026-10-07,Lunch,I08,Sambar Rice,71,71,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,28.5,1,Before service end,75,synthetic_simulation
+2026-10-07,Evening,I09,Sandwich,47,44,3,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,28.5,0,,44,synthetic_simulation
+2026-10-07,Evening,I10,Veg Puff,74,74,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,28.5,1,Before service end,93,synthetic_simulation
+2026-10-07,All Day,I11,Tea,151,151,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,28.5,1,Before service end,198,synthetic_simulation
+2026-10-07,Evening,I12,Fresh Juice,49,47,2,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,28.5,0,,47,synthetic_simulation
+2026-10-08,Breakfast,I01,Idli,88,88,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,24.8,1,Before service end,96,synthetic_simulation
+2026-10-08,Breakfast,I02,Masala Dosa,71,62,9,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,24.8,0,,62,synthetic_simulation
+2026-10-08,Breakfast,I03,Pongal,62,55,7,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,24.8,0,,55,synthetic_simulation
+2026-10-08,Lunch,I04,Veg Meals,93,93,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,24.8,1,Before service end,99,synthetic_simulation
+2026-10-08,Lunch,I05,Chicken Rice,79,79,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,24.8,1,Before service end,80,synthetic_simulation
+2026-10-08,Lunch,I06,Lemon Rice,58,58,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,24.8,1,Before service end,69,synthetic_simulation
+2026-10-08,Breakfast,I07,Poori,59,50,9,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,24.8,0,,50,synthetic_simulation
+2026-10-08,Lunch,I08,Sambar Rice,59,59,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,24.8,1,Before service end,65,synthetic_simulation
+2026-10-08,Evening,I09,Sandwich,50,45,5,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,24.8,0,,45,synthetic_simulation
+2026-10-08,Evening,I10,Veg Puff,75,62,13,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,24.8,0,,62,synthetic_simulation
+2026-10-08,All Day,I11,Tea,149,149,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,24.8,1,Before service end,174,synthetic_simulation
+2026-10-08,Evening,I12,Fresh Juice,38,38,0,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,24.8,1,Before service end,40,synthetic_simulation
+2026-10-09,Breakfast,I01,Idli,105,103,2,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,26.3,0,,103,synthetic_simulation
+2026-10-09,Breakfast,I02,Masala Dosa,91,91,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,26.3,1,Before service end,98,synthetic_simulation
+2026-10-09,Breakfast,I03,Pongal,64,64,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,26.3,1,Before service end,78,synthetic_simulation
+2026-10-09,Lunch,I04,Veg Meals,112,112,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,26.3,1,Before service end,115,synthetic_simulation
+2026-10-09,Lunch,I05,Chicken Rice,88,88,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,26.3,1,Before service end,92,synthetic_simulation
+2026-10-09,Lunch,I06,Lemon Rice,69,69,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,26.3,1,Before service end,79,synthetic_simulation
+2026-10-09,Breakfast,I07,Poori,60,58,2,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,26.3,0,,58,synthetic_simulation
+2026-10-09,Lunch,I08,Sambar Rice,74,74,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,26.3,1,Before service end,82,synthetic_simulation
+2026-10-09,Evening,I09,Sandwich,56,50,6,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,26.3,0,,50,synthetic_simulation
+2026-10-09,Evening,I10,Veg Puff,87,82,5,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,26.3,0,,82,synthetic_simulation
+2026-10-09,All Day,I11,Tea,148,148,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,26.3,1,Before service end,188,synthetic_simulation
+2026-10-09,Evening,I12,Fresh Juice,45,45,0,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,26.3,1,Before service end,49,synthetic_simulation
+2026-10-10,Breakfast,I01,Idli,72,70,2,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,24.7,0,,70,synthetic_simulation
+2026-10-10,Breakfast,I02,Masala Dosa,58,58,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,24.7,1,Before service end,59,synthetic_simulation
+2026-10-10,Breakfast,I03,Pongal,49,49,0,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,24.7,1,Before service end,53,synthetic_simulation
+2026-10-10,Lunch,I04,Veg Meals,80,80,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,24.7,1,Before service end,84,synthetic_simulation
+2026-10-10,Lunch,I05,Chicken Rice,55,55,0,0,100,52,38,3,High,0,None,Weekend,0,Rainy,24.7,1,Before service end,71,synthetic_simulation
+2026-10-10,Lunch,I06,Lemon Rice,43,43,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,24.7,1,Before service end,50,synthetic_simulation
+2026-10-10,Breakfast,I07,Poori,45,45,0,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,24.7,1,Before service end,47,synthetic_simulation
+2026-10-10,Lunch,I08,Sambar Rice,59,59,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,24.7,1,Before service end,63,synthetic_simulation
+2026-10-10,Evening,I09,Sandwich,38,36,2,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,24.7,0,,36,synthetic_simulation
+2026-10-10,Evening,I10,Veg Puff,58,58,0,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,24.7,1,Before service end,66,synthetic_simulation
+2026-10-10,All Day,I11,Tea,127,127,0,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,24.7,1,Before service end,132,synthetic_simulation
+2026-10-10,Evening,I12,Fresh Juice,36,29,7,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,24.7,0,,29,synthetic_simulation
+2026-10-11,Breakfast,I01,Idli,66,66,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,24.9,1,Before service end,78,synthetic_simulation
+2026-10-11,Breakfast,I02,Masala Dosa,49,49,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,24.9,1,Before service end,54,synthetic_simulation
+2026-10-11,Breakfast,I03,Pongal,40,39,1,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,24.9,0,,39,synthetic_simulation
+2026-10-11,Lunch,I04,Veg Meals,64,64,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,24.9,1,Before service end,75,synthetic_simulation
+2026-10-11,Lunch,I05,Chicken Rice,51,51,0,0,100,52,38,3,High,0,None,Weekend,0,Rainy,24.9,1,Before service end,61,synthetic_simulation
+2026-10-11,Lunch,I06,Lemon Rice,45,45,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,24.9,0,,45,synthetic_simulation
+2026-10-11,Breakfast,I07,Poori,36,36,0,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,24.9,1,Before service end,53,synthetic_simulation
+2026-10-11,Lunch,I08,Sambar Rice,48,48,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,24.9,1,Before service end,58,synthetic_simulation
+2026-10-11,Evening,I09,Sandwich,35,32,3,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,24.9,0,,32,synthetic_simulation
+2026-10-11,Evening,I10,Veg Puff,53,53,0,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,24.9,1,Before service end,58,synthetic_simulation
+2026-10-11,All Day,I11,Tea,101,101,0,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,24.9,1,Before service end,136,synthetic_simulation
+2026-10-11,Evening,I12,Fresh Juice,29,29,0,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,24.9,1,Before service end,31,synthetic_simulation
+2026-10-12,Breakfast,I01,Idli,99,98,1,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,28.6,0,,98,synthetic_simulation
+2026-10-12,Breakfast,I02,Masala Dosa,72,72,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,28.6,1,Before service end,75,synthetic_simulation
+2026-10-12,Breakfast,I03,Pongal,58,53,5,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,28.6,0,,53,synthetic_simulation
+2026-10-12,Lunch,I04,Veg Meals,91,81,10,0,85,42,30,3,High,0,None,Weekday,0,Sunny,28.6,0,,81,synthetic_simulation
+2026-10-12,Lunch,I05,Chicken Rice,87,85,2,0,100,52,38,3,High,0,None,Weekday,0,Sunny,28.6,0,,85,synthetic_simulation
+2026-10-12,Lunch,I06,Lemon Rice,61,61,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,28.6,1,Before service end,88,synthetic_simulation
+2026-10-12,Breakfast,I07,Poori,57,57,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,28.6,1,Before service end,68,synthetic_simulation
+2026-10-12,Lunch,I08,Sambar Rice,69,69,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,28.6,0,,69,synthetic_simulation
+2026-10-12,Evening,I09,Sandwich,49,49,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,28.6,1,Before service end,51,synthetic_simulation
+2026-10-12,Evening,I10,Veg Puff,68,68,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,28.6,1,Before service end,74,synthetic_simulation
+2026-10-12,All Day,I11,Tea,155,125,30,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,28.6,0,,125,synthetic_simulation
+2026-10-12,Evening,I12,Fresh Juice,41,41,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,28.6,1,Before service end,43,synthetic_simulation
+2026-10-13,Breakfast,I01,Idli,89,89,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,32.7,1,Before service end,99,synthetic_simulation
+2026-10-13,Breakfast,I02,Masala Dosa,85,85,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,32.7,1,Before service end,91,synthetic_simulation
+2026-10-13,Breakfast,I03,Pongal,66,66,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,32.7,1,Before service end,68,synthetic_simulation
+2026-10-13,Lunch,I04,Veg Meals,109,109,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,32.7,1,Before service end,120,synthetic_simulation
+2026-10-13,Lunch,I05,Chicken Rice,86,86,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,32.7,1,Before service end,92,synthetic_simulation
+2026-10-13,Lunch,I06,Lemon Rice,61,61,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,32.7,1,Before service end,72,synthetic_simulation
+2026-10-13,Breakfast,I07,Poori,53,53,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,32.7,1,Before service end,66,synthetic_simulation
+2026-10-13,Lunch,I08,Sambar Rice,76,66,10,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,32.7,0,,66,synthetic_simulation
+2026-10-13,Evening,I09,Sandwich,56,56,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,32.7,1,Before service end,58,synthetic_simulation
+2026-10-13,Evening,I10,Veg Puff,72,72,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,32.7,1,Before service end,79,synthetic_simulation
+2026-10-13,All Day,I11,Tea,155,155,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,32.7,0,,155,synthetic_simulation
+2026-10-13,Evening,I12,Fresh Juice,48,47,1,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,32.7,0,,47,synthetic_simulation
+2026-10-14,Breakfast,I01,Idli,94,84,10,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.8,0,,84,synthetic_simulation
+2026-10-14,Breakfast,I02,Masala Dosa,71,71,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,78,synthetic_simulation
+2026-10-14,Breakfast,I03,Pongal,60,60,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,61,synthetic_simulation
+2026-10-14,Lunch,I04,Veg Meals,111,99,12,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.8,0,,99,synthetic_simulation
+2026-10-14,Lunch,I05,Chicken Rice,80,80,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.8,1,Before service end,83,synthetic_simulation
+2026-10-14,Lunch,I06,Lemon Rice,60,50,10,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.8,0,,50,synthetic_simulation
+2026-10-14,Breakfast,I07,Poori,54,54,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,58,synthetic_simulation
+2026-10-14,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,83,synthetic_simulation
+2026-10-14,Evening,I09,Sandwich,50,50,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,60,synthetic_simulation
+2026-10-14,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,80,synthetic_simulation
+2026-10-14,All Day,I11,Tea,169,157,12,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.8,0,,157,synthetic_simulation
+2026-10-14,Evening,I12,Fresh Juice,38,33,5,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.8,0,,33,synthetic_simulation
+2026-10-15,Breakfast,I01,Idli,91,91,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.0,1,Before service end,99,synthetic_simulation
+2026-10-15,Breakfast,I02,Masala Dosa,77,71,6,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.0,0,,71,synthetic_simulation
+2026-10-15,Breakfast,I03,Pongal,59,59,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.0,1,Before service end,68,synthetic_simulation
+2026-10-15,Lunch,I04,Veg Meals,97,97,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.0,1,Before service end,110,synthetic_simulation
+2026-10-15,Lunch,I05,Chicken Rice,82,76,6,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.0,0,,76,synthetic_simulation
+2026-10-15,Lunch,I06,Lemon Rice,62,62,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,65,synthetic_simulation
+2026-10-15,Breakfast,I07,Poori,46,46,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,67,synthetic_simulation
+2026-10-15,Lunch,I08,Sambar Rice,61,57,4,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.0,0,,57,synthetic_simulation
+2026-10-15,Evening,I09,Sandwich,47,47,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,48,synthetic_simulation
+2026-10-15,Evening,I10,Veg Puff,69,63,6,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.0,0,,63,synthetic_simulation
+2026-10-15,All Day,I11,Tea,170,135,35,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.0,0,,135,synthetic_simulation
+2026-10-15,Evening,I12,Fresh Juice,41,41,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.0,1,Before service end,53,synthetic_simulation
+2026-10-16,Breakfast,I01,Idli,98,79,19,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,28.5,0,,79,synthetic_simulation
+2026-10-16,Breakfast,I02,Masala Dosa,80,74,6,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,28.5,0,,74,synthetic_simulation
+2026-10-16,Breakfast,I03,Pongal,61,55,6,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,28.5,0,,55,synthetic_simulation
+2026-10-16,Lunch,I04,Veg Meals,109,109,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,28.5,1,Before service end,113,synthetic_simulation
+2026-10-16,Lunch,I05,Chicken Rice,79,79,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,28.5,1,Before service end,95,synthetic_simulation
+2026-10-16,Lunch,I06,Lemon Rice,66,66,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,28.5,1,Before service end,80,synthetic_simulation
+2026-10-16,Breakfast,I07,Poori,62,62,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,28.5,1,Before service end,69,synthetic_simulation
+2026-10-16,Lunch,I08,Sambar Rice,72,64,8,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,28.5,0,,64,synthetic_simulation
+2026-10-16,Evening,I09,Sandwich,56,56,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,28.5,1,Before service end,58,synthetic_simulation
+2026-10-16,Evening,I10,Veg Puff,92,85,7,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,28.5,0,,85,synthetic_simulation
+2026-10-16,All Day,I11,Tea,159,159,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,28.5,1,Before service end,189,synthetic_simulation
+2026-10-16,Evening,I12,Fresh Juice,53,53,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,28.5,0,,53,synthetic_simulation
+2026-10-17,Breakfast,I01,Idli,80,67,13,0,25,9,12,4,Low,0,None,Weekend,0,Cloudy,28.3,0,,67,synthetic_simulation
+2026-10-17,Breakfast,I02,Masala Dosa,54,54,0,0,55,22,20,3,Medium,0,None,Weekend,0,Cloudy,28.3,0,,54,synthetic_simulation
+2026-10-17,Breakfast,I03,Pongal,49,47,2,0,35,14,13,4,Low,0,None,Weekend,0,Cloudy,28.3,0,,47,synthetic_simulation
+2026-10-17,Lunch,I04,Veg Meals,74,74,0,0,85,42,30,3,High,0,None,Weekend,0,Cloudy,28.3,1,Before service end,80,synthetic_simulation
+2026-10-17,Lunch,I05,Chicken Rice,61,61,0,0,100,52,38,3,High,0,None,Weekend,0,Cloudy,28.3,0,,61,synthetic_simulation
+2026-10-17,Lunch,I06,Lemon Rice,59,47,12,0,55,22,18,4,Medium,0,None,Weekend,0,Cloudy,28.3,0,,47,synthetic_simulation
+2026-10-17,Breakfast,I07,Poori,48,48,0,0,40,16,15,3,Medium,0,None,Weekend,0,Cloudy,28.3,1,Before service end,49,synthetic_simulation
+2026-10-17,Lunch,I08,Sambar Rice,53,53,0,0,60,25,20,4,Medium,0,None,Weekend,0,Cloudy,28.3,0,,53,synthetic_simulation
+2026-10-17,Evening,I09,Sandwich,32,32,0,0,45,18,16,5,Medium,0,None,Weekend,0,Cloudy,28.3,1,Before service end,37,synthetic_simulation
+2026-10-17,Evening,I10,Veg Puff,53,53,0,0,25,10,10,8,Low,0,None,Weekend,0,Cloudy,28.3,0,,53,synthetic_simulation
+2026-10-17,All Day,I11,Tea,109,90,19,0,12,4,6,2,Low,0,None,Weekend,0,Cloudy,28.3,0,,90,synthetic_simulation
+2026-10-17,Evening,I12,Fresh Juice,34,34,0,0,35,15,12,2,Low,0,None,Weekend,0,Cloudy,28.3,1,Before service end,42,synthetic_simulation
+2026-10-18,Breakfast,I01,Idli,59,59,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,27.9,1,Before service end,77,synthetic_simulation
+2026-10-18,Breakfast,I02,Masala Dosa,54,54,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,27.9,1,Before service end,57,synthetic_simulation
+2026-10-18,Breakfast,I03,Pongal,43,41,2,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,27.9,0,,41,synthetic_simulation
+2026-10-18,Lunch,I04,Veg Meals,66,66,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,27.9,1,Before service end,76,synthetic_simulation
+2026-10-18,Lunch,I05,Chicken Rice,52,51,1,0,100,52,38,3,High,0,None,Weekend,0,Rainy,27.9,0,,51,synthetic_simulation
+2026-10-18,Lunch,I06,Lemon Rice,46,46,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,27.9,1,Before service end,47,synthetic_simulation
+2026-10-18,Breakfast,I07,Poori,40,37,3,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,27.9,0,,37,synthetic_simulation
+2026-10-18,Lunch,I08,Sambar Rice,50,50,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,27.9,1,Before service end,53,synthetic_simulation
+2026-10-18,Evening,I09,Sandwich,38,37,1,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,27.9,0,,37,synthetic_simulation
+2026-10-18,Evening,I10,Veg Puff,60,49,11,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,27.9,0,,49,synthetic_simulation
+2026-10-18,All Day,I11,Tea,112,109,3,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,27.9,0,,109,synthetic_simulation
+2026-10-18,Evening,I12,Fresh Juice,29,27,2,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,27.9,0,,27,synthetic_simulation
+2026-10-19,Breakfast,I01,Idli,96,81,15,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,26.6,0,,81,synthetic_simulation
+2026-10-19,Breakfast,I02,Masala Dosa,69,69,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,26.6,1,Before service end,91,synthetic_simulation
+2026-10-19,Breakfast,I03,Pongal,56,56,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,26.6,1,Before service end,64,synthetic_simulation
+2026-10-19,Lunch,I04,Veg Meals,102,93,9,0,85,42,30,3,High,0,None,Weekday,0,Rainy,26.6,0,,93,synthetic_simulation
+2026-10-19,Lunch,I05,Chicken Rice,89,83,6,0,100,52,38,3,High,0,None,Weekday,0,Rainy,26.6,0,,83,synthetic_simulation
+2026-10-19,Lunch,I06,Lemon Rice,68,62,6,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,26.6,0,,62,synthetic_simulation
+2026-10-19,Breakfast,I07,Poori,59,59,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,26.6,0,,59,synthetic_simulation
+2026-10-19,Lunch,I08,Sambar Rice,67,66,1,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,26.6,0,,66,synthetic_simulation
+2026-10-19,Evening,I09,Sandwich,46,43,3,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,26.6,0,,43,synthetic_simulation
+2026-10-19,Evening,I10,Veg Puff,79,79,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,26.6,1,Before service end,85,synthetic_simulation
+2026-10-19,All Day,I11,Tea,164,164,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,26.6,1,Before service end,177,synthetic_simulation
+2026-10-19,Evening,I12,Fresh Juice,42,42,0,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,26.6,1,Before service end,45,synthetic_simulation
+2026-10-20,Breakfast,I01,Idli,89,89,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,25.6,1,Before service end,105,synthetic_simulation
+2026-10-20,Breakfast,I02,Masala Dosa,78,78,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,25.6,1,Before service end,95,synthetic_simulation
+2026-10-20,Breakfast,I03,Pongal,67,63,4,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,25.6,0,,63,synthetic_simulation
+2026-10-20,Lunch,I04,Veg Meals,87,78,9,0,85,42,30,3,High,0,None,Weekday,0,Rainy,25.6,0,,78,synthetic_simulation
+2026-10-20,Lunch,I05,Chicken Rice,83,83,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,25.6,1,Before service end,95,synthetic_simulation
+2026-10-20,Lunch,I06,Lemon Rice,60,60,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,25.6,1,Before service end,71,synthetic_simulation
+2026-10-20,Breakfast,I07,Poori,66,61,5,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,25.6,0,,61,synthetic_simulation
+2026-10-20,Lunch,I08,Sambar Rice,71,71,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,25.6,1,Before service end,80,synthetic_simulation
+2026-10-20,Evening,I09,Sandwich,49,43,6,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,25.6,0,,43,synthetic_simulation
+2026-10-20,Evening,I10,Veg Puff,80,61,19,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,25.6,0,,61,synthetic_simulation
+2026-10-20,All Day,I11,Tea,137,137,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,25.6,1,Before service end,189,synthetic_simulation
+2026-10-20,Evening,I12,Fresh Juice,41,37,4,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,25.6,0,,37,synthetic_simulation
+2026-10-21,Breakfast,I01,Idli,95,72,23,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,31.1,0,,72,synthetic_simulation
+2026-10-21,Breakfast,I02,Masala Dosa,74,74,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,31.1,1,Before service end,85,synthetic_simulation
+2026-10-21,Breakfast,I03,Pongal,56,44,12,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,31.1,0,,44,synthetic_simulation
+2026-10-21,Lunch,I04,Veg Meals,80,80,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,31.1,1,Before service end,119,synthetic_simulation
+2026-10-21,Lunch,I05,Chicken Rice,74,74,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,31.1,1,Before service end,81,synthetic_simulation
+2026-10-21,Lunch,I06,Lemon Rice,61,61,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,31.1,1,Before service end,74,synthetic_simulation
+2026-10-21,Breakfast,I07,Poori,59,59,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,31.1,1,Before service end,63,synthetic_simulation
+2026-10-21,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,31.1,1,Before service end,88,synthetic_simulation
+2026-10-21,Evening,I09,Sandwich,45,45,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,31.1,1,Before service end,55,synthetic_simulation
+2026-10-21,Evening,I10,Veg Puff,73,73,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,31.1,1,Before service end,92,synthetic_simulation
+2026-10-21,All Day,I11,Tea,151,147,4,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,31.1,0,,147,synthetic_simulation
+2026-10-21,Evening,I12,Fresh Juice,44,37,7,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,31.1,0,,37,synthetic_simulation
+2026-10-22,Breakfast,I01,Idli,87,74,13,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.6,0,,74,synthetic_simulation
+2026-10-22,Breakfast,I02,Masala Dosa,63,63,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.6,1,Before service end,82,synthetic_simulation
+2026-10-22,Breakfast,I03,Pongal,62,53,9,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.6,0,,53,synthetic_simulation
+2026-10-22,Lunch,I04,Veg Meals,98,98,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.6,1,Before service end,103,synthetic_simulation
+2026-10-22,Lunch,I05,Chicken Rice,81,81,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.6,1,Before service end,100,synthetic_simulation
+2026-10-22,Lunch,I06,Lemon Rice,74,70,4,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.6,0,,70,synthetic_simulation
+2026-10-22,Breakfast,I07,Poori,52,52,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.6,1,Before service end,56,synthetic_simulation
+2026-10-22,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.6,1,Before service end,73,synthetic_simulation
+2026-10-22,Evening,I09,Sandwich,45,45,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.6,1,Before service end,47,synthetic_simulation
+2026-10-22,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.6,1,Before service end,99,synthetic_simulation
+2026-10-22,All Day,I11,Tea,154,138,16,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.6,0,,138,synthetic_simulation
+2026-10-22,Evening,I12,Fresh Juice,41,41,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.6,1,Before service end,43,synthetic_simulation
+2026-10-23,Breakfast,I01,Idli,112,112,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,24.2,1,Before service end,115,synthetic_simulation
+2026-10-23,Breakfast,I02,Masala Dosa,79,79,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,24.2,1,Before service end,89,synthetic_simulation
+2026-10-23,Breakfast,I03,Pongal,63,63,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,24.2,1,Before service end,64,synthetic_simulation
+2026-10-23,Lunch,I04,Veg Meals,104,104,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,24.2,1,Before service end,108,synthetic_simulation
+2026-10-23,Lunch,I05,Chicken Rice,77,77,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,24.2,1,Before service end,102,synthetic_simulation
+2026-10-23,Lunch,I06,Lemon Rice,68,68,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,24.2,1,Before service end,80,synthetic_simulation
+2026-10-23,Breakfast,I07,Poori,57,57,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,24.2,1,Before service end,67,synthetic_simulation
+2026-10-23,Lunch,I08,Sambar Rice,80,80,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,24.2,1,Before service end,90,synthetic_simulation
+2026-10-23,Evening,I09,Sandwich,48,48,0,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,24.2,1,Before service end,54,synthetic_simulation
+2026-10-23,Evening,I10,Veg Puff,85,85,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,24.2,1,Before service end,95,synthetic_simulation
+2026-10-23,All Day,I11,Tea,162,147,15,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,24.2,0,,147,synthetic_simulation
+2026-10-23,Evening,I12,Fresh Juice,49,44,5,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,24.2,0,,44,synthetic_simulation
+2026-10-24,Breakfast,I01,Idli,78,78,0,0,25,9,12,4,Low,0,None,Weekend,0,Cloudy,31.6,1,Before service end,89,synthetic_simulation
+2026-10-24,Breakfast,I02,Masala Dosa,58,41,17,0,55,22,20,3,Medium,0,None,Weekend,0,Cloudy,31.6,0,,41,synthetic_simulation
+2026-10-24,Breakfast,I03,Pongal,42,42,0,0,35,14,13,4,Low,0,None,Weekend,0,Cloudy,31.6,1,Before service end,49,synthetic_simulation
+2026-10-24,Lunch,I04,Veg Meals,85,83,2,0,85,42,30,3,High,0,None,Weekend,0,Cloudy,31.6,0,,83,synthetic_simulation
+2026-10-24,Lunch,I05,Chicken Rice,65,58,7,0,100,52,38,3,High,0,None,Weekend,0,Cloudy,31.6,0,,58,synthetic_simulation
+2026-10-24,Lunch,I06,Lemon Rice,48,47,1,0,55,22,18,4,Medium,0,None,Weekend,0,Cloudy,31.6,0,,47,synthetic_simulation
+2026-10-24,Breakfast,I07,Poori,43,43,0,0,40,16,15,3,Medium,0,None,Weekend,0,Cloudy,31.6,1,Before service end,56,synthetic_simulation
+2026-10-24,Lunch,I08,Sambar Rice,47,47,0,0,60,25,20,4,Medium,0,None,Weekend,0,Cloudy,31.6,1,Before service end,60,synthetic_simulation
+2026-10-24,Evening,I09,Sandwich,41,41,0,0,45,18,16,5,Medium,0,None,Weekend,0,Cloudy,31.6,1,Before service end,50,synthetic_simulation
+2026-10-24,Evening,I10,Veg Puff,63,62,1,0,25,10,10,8,Low,0,None,Weekend,0,Cloudy,31.6,0,,62,synthetic_simulation
+2026-10-24,All Day,I11,Tea,129,103,26,0,12,4,6,2,Low,0,None,Weekend,0,Cloudy,31.6,0,,103,synthetic_simulation
+2026-10-24,Evening,I12,Fresh Juice,34,34,0,0,35,15,12,2,Low,0,None,Weekend,0,Cloudy,31.6,1,Before service end,35,synthetic_simulation
+2026-10-25,Breakfast,I01,Idli,64,64,0,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,29.7,1,Before service end,72,synthetic_simulation
+2026-10-25,Breakfast,I02,Masala Dosa,52,52,0,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,29.7,1,Before service end,59,synthetic_simulation
+2026-10-25,Breakfast,I03,Pongal,41,41,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,29.7,1,Before service end,46,synthetic_simulation
+2026-10-25,Lunch,I04,Veg Meals,61,61,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,29.7,1,Before service end,91,synthetic_simulation
+2026-10-25,Lunch,I05,Chicken Rice,62,62,0,0,100,52,38,3,High,0,None,Weekend,0,Sunny,29.7,1,Before service end,68,synthetic_simulation
+2026-10-25,Lunch,I06,Lemon Rice,52,42,10,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,29.7,0,,42,synthetic_simulation
+2026-10-25,Breakfast,I07,Poori,42,42,0,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,29.7,1,Before service end,46,synthetic_simulation
+2026-10-25,Lunch,I08,Sambar Rice,47,47,0,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,29.7,1,Before service end,50,synthetic_simulation
+2026-10-25,Evening,I09,Sandwich,36,35,1,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,29.7,0,,35,synthetic_simulation
+2026-10-25,Evening,I10,Veg Puff,54,54,0,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,29.7,1,Before service end,65,synthetic_simulation
+2026-10-25,All Day,I11,Tea,110,98,12,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,29.7,0,,98,synthetic_simulation
+2026-10-25,Evening,I12,Fresh Juice,32,32,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,29.7,1,Before service end,35,synthetic_simulation
+2026-10-26,Breakfast,I01,Idli,84,84,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,30.4,0,,84,synthetic_simulation
+2026-10-26,Breakfast,I02,Masala Dosa,75,62,13,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,30.4,0,,62,synthetic_simulation
+2026-10-26,Breakfast,I03,Pongal,57,57,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,30.4,1,Before service end,61,synthetic_simulation
+2026-10-26,Lunch,I04,Veg Meals,88,66,22,0,85,42,30,3,High,0,None,Weekday,0,Sunny,30.4,0,,66,synthetic_simulation
+2026-10-26,Lunch,I05,Chicken Rice,76,76,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,30.4,1,Before service end,95,synthetic_simulation
+2026-10-26,Lunch,I06,Lemon Rice,57,57,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,30.4,1,Before service end,69,synthetic_simulation
+2026-10-26,Breakfast,I07,Poori,56,56,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,30.4,1,Before service end,69,synthetic_simulation
+2026-10-26,Lunch,I08,Sambar Rice,78,73,5,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,30.4,0,,73,synthetic_simulation
+2026-10-26,Evening,I09,Sandwich,48,48,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,30.4,1,Before service end,61,synthetic_simulation
+2026-10-26,Evening,I10,Veg Puff,74,74,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,30.4,0,,74,synthetic_simulation
+2026-10-26,All Day,I11,Tea,147,147,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,30.4,1,Before service end,165,synthetic_simulation
+2026-10-26,Evening,I12,Fresh Juice,47,43,4,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,30.4,0,,43,synthetic_simulation
+2026-10-27,Breakfast,I01,Idli,105,99,6,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,36.1,0,,99,synthetic_simulation
+2026-10-27,Breakfast,I02,Masala Dosa,81,81,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,36.1,1,Before service end,84,synthetic_simulation
+2026-10-27,Breakfast,I03,Pongal,58,58,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,36.1,1,Before service end,59,synthetic_simulation
+2026-10-27,Lunch,I04,Veg Meals,108,108,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,36.1,1,Before service end,112,synthetic_simulation
+2026-10-27,Lunch,I05,Chicken Rice,75,75,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,36.1,1,Before service end,87,synthetic_simulation
+2026-10-27,Lunch,I06,Lemon Rice,59,58,1,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,36.1,0,,58,synthetic_simulation
+2026-10-27,Breakfast,I07,Poori,59,48,11,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,36.1,0,,48,synthetic_simulation
+2026-10-27,Lunch,I08,Sambar Rice,70,70,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,36.1,1,Before service end,83,synthetic_simulation
+2026-10-27,Evening,I09,Sandwich,50,39,11,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,36.1,0,,39,synthetic_simulation
+2026-10-27,Evening,I10,Veg Puff,90,81,9,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,36.1,0,,81,synthetic_simulation
+2026-10-27,All Day,I11,Tea,149,133,16,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,36.1,0,,133,synthetic_simulation
+2026-10-27,Evening,I12,Fresh Juice,46,46,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,36.1,1,Before service end,56,synthetic_simulation
+2026-10-28,Breakfast,I01,Idli,97,97,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,31.3,1,Before service end,100,synthetic_simulation
+2026-10-28,Breakfast,I02,Masala Dosa,79,71,8,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,31.3,0,,71,synthetic_simulation
+2026-10-28,Breakfast,I03,Pongal,62,53,9,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,31.3,0,,53,synthetic_simulation
+2026-10-28,Lunch,I04,Veg Meals,95,95,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,31.3,1,Before service end,106,synthetic_simulation
+2026-10-28,Lunch,I05,Chicken Rice,78,78,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,31.3,1,Before service end,85,synthetic_simulation
+2026-10-28,Lunch,I06,Lemon Rice,63,59,4,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,31.3,0,,59,synthetic_simulation
+2026-10-28,Breakfast,I07,Poori,58,52,6,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,31.3,0,,52,synthetic_simulation
+2026-10-28,Lunch,I08,Sambar Rice,72,62,10,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,31.3,0,,62,synthetic_simulation
+2026-10-28,Evening,I09,Sandwich,48,45,3,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,31.3,0,,45,synthetic_simulation
+2026-10-28,Evening,I10,Veg Puff,84,75,9,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,31.3,0,,75,synthetic_simulation
+2026-10-28,All Day,I11,Tea,149,149,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,31.3,1,Before service end,165,synthetic_simulation
+2026-10-28,Evening,I12,Fresh Juice,37,37,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,31.3,1,Before service end,49,synthetic_simulation
+2026-10-29,Breakfast,I01,Idli,94,94,0,0,25,9,12,4,Low,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,129,synthetic_simulation
+2026-10-29,Breakfast,I02,Masala Dosa,81,81,0,0,55,22,20,3,Medium,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,103,synthetic_simulation
+2026-10-29,Breakfast,I03,Pongal,54,54,0,0,35,14,13,4,Low,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,59,synthetic_simulation
+2026-10-29,Lunch,I04,Veg Meals,96,96,0,0,85,42,30,3,High,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,131,synthetic_simulation
+2026-10-29,Lunch,I05,Chicken Rice,81,81,0,0,100,52,38,3,High,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,122,synthetic_simulation
+2026-10-29,Lunch,I06,Lemon Rice,60,60,0,0,55,22,18,4,Medium,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,64,synthetic_simulation
+2026-10-29,Breakfast,I07,Poori,57,50,7,0,40,16,15,3,Medium,1,Campus event,Weekday,0,Rainy,31.4,0,,50,synthetic_simulation
+2026-10-29,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,87,synthetic_simulation
+2026-10-29,Evening,I09,Sandwich,55,55,0,0,45,18,16,5,Medium,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,63,synthetic_simulation
+2026-10-29,Evening,I10,Veg Puff,67,67,0,0,25,10,10,8,Low,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,98,synthetic_simulation
+2026-10-29,All Day,I11,Tea,160,160,0,0,12,4,6,2,Low,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,224,synthetic_simulation
+2026-10-29,Evening,I12,Fresh Juice,48,48,0,0,35,15,12,2,Low,1,Campus event,Weekday,0,Rainy,31.4,1,Before service end,50,synthetic_simulation
+2026-10-30,Breakfast,I01,Idli,104,98,6,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,31.4,0,,98,synthetic_simulation
+2026-10-30,Breakfast,I02,Masala Dosa,75,68,7,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,31.4,0,,68,synthetic_simulation
+2026-10-30,Breakfast,I03,Pongal,64,64,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,31.4,1,Before service end,81,synthetic_simulation
+2026-10-30,Lunch,I04,Veg Meals,108,108,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,31.4,1,Before service end,123,synthetic_simulation
+2026-10-30,Lunch,I05,Chicken Rice,96,91,5,0,100,52,38,3,High,0,None,Weekday,0,Rainy,31.4,0,,91,synthetic_simulation
+2026-10-30,Lunch,I06,Lemon Rice,61,61,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,31.4,1,Before service end,71,synthetic_simulation
+2026-10-30,Breakfast,I07,Poori,64,59,5,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,31.4,0,,59,synthetic_simulation
+2026-10-30,Lunch,I08,Sambar Rice,66,66,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,31.4,1,Before service end,82,synthetic_simulation
+2026-10-30,Evening,I09,Sandwich,52,44,8,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,31.4,0,,44,synthetic_simulation
+2026-10-30,Evening,I10,Veg Puff,75,75,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,31.4,1,Before service end,83,synthetic_simulation
+2026-10-30,All Day,I11,Tea,154,154,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,31.4,1,Before service end,169,synthetic_simulation
+2026-10-30,Evening,I12,Fresh Juice,50,47,3,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,31.4,0,,47,synthetic_simulation
+2026-10-31,Breakfast,I01,Idli,68,68,0,0,25,9,12,4,Low,0,None,Weekend,1,Sunny,30.1,1,Before service end,91,synthetic_simulation
+2026-10-31,Breakfast,I02,Masala Dosa,55,55,0,0,55,22,20,3,Medium,0,None,Weekend,1,Sunny,30.1,1,Before service end,63,synthetic_simulation
+2026-10-31,Breakfast,I03,Pongal,44,44,0,0,35,14,13,4,Low,0,None,Weekend,1,Sunny,30.1,1,Before service end,55,synthetic_simulation
+2026-10-31,Lunch,I04,Veg Meals,82,82,0,0,85,42,30,3,High,0,None,Weekend,1,Sunny,30.1,1,Before service end,99,synthetic_simulation
+2026-10-31,Lunch,I05,Chicken Rice,64,64,0,0,100,52,38,3,High,0,None,Weekend,1,Sunny,30.1,0,,64,synthetic_simulation
+2026-10-31,Lunch,I06,Lemon Rice,52,52,0,0,55,22,18,4,Medium,0,None,Weekend,1,Sunny,30.1,1,Before service end,62,synthetic_simulation
+2026-10-31,Breakfast,I07,Poori,41,41,0,0,40,16,15,3,Medium,0,None,Weekend,1,Sunny,30.1,1,Before service end,56,synthetic_simulation
+2026-10-31,Lunch,I08,Sambar Rice,54,54,0,0,60,25,20,4,Medium,0,None,Weekend,1,Sunny,30.1,1,Before service end,57,synthetic_simulation
+2026-10-31,Evening,I09,Sandwich,33,33,0,0,45,18,16,5,Medium,0,None,Weekend,1,Sunny,30.1,1,Before service end,55,synthetic_simulation
+2026-10-31,Evening,I10,Veg Puff,66,66,0,0,25,10,10,8,Low,0,None,Weekend,1,Sunny,30.1,1,Before service end,79,synthetic_simulation
+2026-10-31,All Day,I11,Tea,123,123,0,0,12,4,6,2,Low,0,None,Weekend,1,Sunny,30.1,1,Before service end,145,synthetic_simulation
+2026-10-31,Evening,I12,Fresh Juice,34,34,0,0,35,15,12,2,Low,0,None,Weekend,1,Sunny,30.1,1,Before service end,39,synthetic_simulation
+2026-11-01,Breakfast,I01,Idli,59,59,0,0,25,9,12,4,Low,0,None,Weekend,1,Cloudy,25.8,1,Before service end,88,synthetic_simulation
+2026-11-01,Breakfast,I02,Masala Dosa,47,47,0,0,55,22,20,3,Medium,0,None,Weekend,1,Cloudy,25.8,1,Before service end,61,synthetic_simulation
+2026-11-01,Breakfast,I03,Pongal,41,41,0,0,35,14,13,4,Low,0,None,Weekend,1,Cloudy,25.8,1,Before service end,43,synthetic_simulation
+2026-11-01,Lunch,I04,Veg Meals,70,70,0,0,85,42,30,3,High,0,None,Weekend,1,Cloudy,25.8,1,Before service end,78,synthetic_simulation
+2026-11-01,Lunch,I05,Chicken Rice,57,57,0,0,100,52,38,3,High,0,None,Weekend,1,Cloudy,25.8,1,Before service end,74,synthetic_simulation
+2026-11-01,Lunch,I06,Lemon Rice,50,50,0,0,55,22,18,4,Medium,0,None,Weekend,1,Cloudy,25.8,1,Before service end,57,synthetic_simulation
+2026-11-01,Breakfast,I07,Poori,39,39,0,0,40,16,15,3,Medium,0,None,Weekend,1,Cloudy,25.8,1,Before service end,43,synthetic_simulation
+2026-11-01,Lunch,I08,Sambar Rice,52,52,0,0,60,25,20,4,Medium,0,None,Weekend,1,Cloudy,25.8,1,Before service end,67,synthetic_simulation
+2026-11-01,Evening,I09,Sandwich,34,34,0,0,45,18,16,5,Medium,0,None,Weekend,1,Cloudy,25.8,1,Before service end,36,synthetic_simulation
+2026-11-01,Evening,I10,Veg Puff,55,55,0,0,25,10,10,8,Low,0,None,Weekend,1,Cloudy,25.8,1,Before service end,77,synthetic_simulation
+2026-11-01,All Day,I11,Tea,103,103,0,0,12,4,6,2,Low,0,None,Weekend,1,Cloudy,25.8,1,Before service end,133,synthetic_simulation
+2026-11-01,Evening,I12,Fresh Juice,31,31,0,0,35,15,12,2,Low,0,None,Weekend,1,Cloudy,25.8,1,Before service end,36,synthetic_simulation
+2026-11-02,Breakfast,I01,Idli,85,85,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,30.9,1,Before service end,96,synthetic_simulation
+2026-11-02,Breakfast,I02,Masala Dosa,88,82,6,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,30.9,0,,82,synthetic_simulation
+2026-11-02,Breakfast,I03,Pongal,61,49,12,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,30.9,0,,49,synthetic_simulation
+2026-11-02,Lunch,I04,Veg Meals,101,93,8,0,85,42,30,3,High,0,None,Weekday,0,Sunny,30.9,0,,93,synthetic_simulation
+2026-11-02,Lunch,I05,Chicken Rice,84,84,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,30.9,0,,84,synthetic_simulation
+2026-11-02,Lunch,I06,Lemon Rice,64,64,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,30.9,1,Before service end,76,synthetic_simulation
+2026-11-02,Breakfast,I07,Poori,47,47,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,30.9,1,Before service end,67,synthetic_simulation
+2026-11-02,Lunch,I08,Sambar Rice,69,69,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,30.9,1,Before service end,85,synthetic_simulation
+2026-11-02,Evening,I09,Sandwich,45,45,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,30.9,1,Before service end,58,synthetic_simulation
+2026-11-02,Evening,I10,Veg Puff,76,72,4,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,30.9,0,,72,synthetic_simulation
+2026-11-02,All Day,I11,Tea,151,151,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,30.9,1,Before service end,156,synthetic_simulation
+2026-11-02,Evening,I12,Fresh Juice,38,38,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,30.9,1,Before service end,51,synthetic_simulation
+2026-11-03,Breakfast,I01,Idli,84,84,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.0,1,Before service end,96,synthetic_simulation
+2026-11-03,Breakfast,I02,Masala Dosa,63,63,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,86,synthetic_simulation
+2026-11-03,Breakfast,I03,Pongal,55,55,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.0,1,Before service end,70,synthetic_simulation
+2026-11-03,Lunch,I04,Veg Meals,100,100,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.0,1,Before service end,107,synthetic_simulation
+2026-11-03,Lunch,I05,Chicken Rice,82,82,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.0,1,Before service end,100,synthetic_simulation
+2026-11-03,Lunch,I06,Lemon Rice,63,63,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,64,synthetic_simulation
+2026-11-03,Breakfast,I07,Poori,60,60,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,71,synthetic_simulation
+2026-11-03,Lunch,I08,Sambar Rice,69,69,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.0,1,Before service end,71,synthetic_simulation
+2026-11-03,Evening,I09,Sandwich,52,44,8,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.0,0,,44,synthetic_simulation
+2026-11-03,Evening,I10,Veg Puff,83,65,18,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.0,0,,65,synthetic_simulation
+2026-11-03,All Day,I11,Tea,179,165,14,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.0,0,,165,synthetic_simulation
+2026-11-03,Evening,I12,Fresh Juice,44,41,3,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.0,0,,41,synthetic_simulation
+2026-11-04,Breakfast,I01,Idli,93,89,4,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,33.6,0,,89,synthetic_simulation
+2026-11-04,Breakfast,I02,Masala Dosa,76,76,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,33.6,1,Before service end,79,synthetic_simulation
+2026-11-04,Breakfast,I03,Pongal,60,58,2,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,33.6,0,,58,synthetic_simulation
+2026-11-04,Lunch,I04,Veg Meals,100,84,16,0,85,42,30,3,High,0,None,Weekday,0,Sunny,33.6,0,,84,synthetic_simulation
+2026-11-04,Lunch,I05,Chicken Rice,80,80,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,33.6,1,Before service end,90,synthetic_simulation
+2026-11-04,Lunch,I06,Lemon Rice,69,55,14,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,33.6,0,,55,synthetic_simulation
+2026-11-04,Breakfast,I07,Poori,54,54,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,33.6,1,Before service end,63,synthetic_simulation
+2026-11-04,Lunch,I08,Sambar Rice,61,61,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,33.6,1,Before service end,70,synthetic_simulation
+2026-11-04,Evening,I09,Sandwich,48,46,2,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,33.6,0,,46,synthetic_simulation
+2026-11-04,Evening,I10,Veg Puff,74,74,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,33.6,1,Before service end,93,synthetic_simulation
+2026-11-04,All Day,I11,Tea,145,145,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,33.6,1,Before service end,172,synthetic_simulation
+2026-11-04,Evening,I12,Fresh Juice,43,43,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,33.6,1,Before service end,48,synthetic_simulation
+2026-11-05,Breakfast,I01,Idli,79,79,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,25.8,1,Before service end,81,synthetic_simulation
+2026-11-05,Breakfast,I02,Masala Dosa,66,66,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,25.8,1,Before service end,71,synthetic_simulation
+2026-11-05,Breakfast,I03,Pongal,56,56,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,25.8,1,Before service end,64,synthetic_simulation
+2026-11-05,Lunch,I04,Veg Meals,83,83,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,25.8,1,Before service end,129,synthetic_simulation
+2026-11-05,Lunch,I05,Chicken Rice,72,72,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,25.8,1,Before service end,85,synthetic_simulation
+2026-11-05,Lunch,I06,Lemon Rice,63,62,1,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,25.8,0,,62,synthetic_simulation
+2026-11-05,Breakfast,I07,Poori,56,42,14,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,25.8,0,,42,synthetic_simulation
+2026-11-05,Lunch,I08,Sambar Rice,64,64,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,25.8,1,Before service end,86,synthetic_simulation
+2026-11-05,Evening,I09,Sandwich,51,45,6,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,25.8,0,,45,synthetic_simulation
+2026-11-05,Evening,I10,Veg Puff,71,71,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,25.8,1,Before service end,77,synthetic_simulation
+2026-11-05,All Day,I11,Tea,152,119,33,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,25.8,0,,119,synthetic_simulation
+2026-11-05,Evening,I12,Fresh Juice,39,38,1,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,25.8,0,,38,synthetic_simulation
+2026-11-06,Breakfast,I01,Idli,103,103,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,25.7,1,Before service end,105,synthetic_simulation
+2026-11-06,Breakfast,I02,Masala Dosa,87,72,15,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,25.7,0,,72,synthetic_simulation
+2026-11-06,Breakfast,I03,Pongal,62,57,5,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,25.7,0,,57,synthetic_simulation
+2026-11-06,Lunch,I04,Veg Meals,115,115,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,25.7,1,Before service end,139,synthetic_simulation
+2026-11-06,Lunch,I05,Chicken Rice,82,82,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,25.7,1,Before service end,94,synthetic_simulation
+2026-11-06,Lunch,I06,Lemon Rice,70,69,1,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,25.7,0,,69,synthetic_simulation
+2026-11-06,Breakfast,I07,Poori,61,61,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,25.7,1,Before service end,66,synthetic_simulation
+2026-11-06,Lunch,I08,Sambar Rice,73,73,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,25.7,1,Before service end,78,synthetic_simulation
+2026-11-06,Evening,I09,Sandwich,52,41,11,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,25.7,0,,41,synthetic_simulation
+2026-11-06,Evening,I10,Veg Puff,75,75,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,25.7,1,Before service end,97,synthetic_simulation
+2026-11-06,All Day,I11,Tea,153,153,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,25.7,1,Before service end,180,synthetic_simulation
+2026-11-06,Evening,I12,Fresh Juice,46,43,3,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,25.7,0,,43,synthetic_simulation
+2026-11-07,Breakfast,I01,Idli,76,64,12,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,32.1,0,,64,synthetic_simulation
+2026-11-07,Breakfast,I02,Masala Dosa,57,57,0,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,32.1,0,,57,synthetic_simulation
+2026-11-07,Breakfast,I03,Pongal,46,46,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,32.1,1,Before service end,52,synthetic_simulation
+2026-11-07,Lunch,I04,Veg Meals,74,74,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,32.1,1,Before service end,91,synthetic_simulation
+2026-11-07,Lunch,I05,Chicken Rice,61,61,0,0,100,52,38,3,High,0,None,Weekend,0,Sunny,32.1,1,Before service end,63,synthetic_simulation
+2026-11-07,Lunch,I06,Lemon Rice,55,50,5,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,32.1,0,,50,synthetic_simulation
+2026-11-07,Breakfast,I07,Poori,50,50,0,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,32.1,1,Before service end,51,synthetic_simulation
+2026-11-07,Lunch,I08,Sambar Rice,50,50,0,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,32.1,1,Before service end,73,synthetic_simulation
+2026-11-07,Evening,I09,Sandwich,36,36,0,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,32.1,1,Before service end,42,synthetic_simulation
+2026-11-07,Evening,I10,Veg Puff,58,58,0,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,32.1,0,,58,synthetic_simulation
+2026-11-07,All Day,I11,Tea,110,110,0,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,32.1,0,,110,synthetic_simulation
+2026-11-07,Evening,I12,Fresh Juice,32,32,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,32.1,1,Before service end,36,synthetic_simulation
+2026-11-08,Breakfast,I01,Idli,61,61,0,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,29.0,1,Before service end,90,synthetic_simulation
+2026-11-08,Breakfast,I02,Masala Dosa,47,47,0,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,29.0,1,Before service end,55,synthetic_simulation
+2026-11-08,Breakfast,I03,Pongal,45,45,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,29.0,1,Before service end,53,synthetic_simulation
+2026-11-08,Lunch,I04,Veg Meals,62,62,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,29.0,1,Before service end,75,synthetic_simulation
+2026-11-08,Lunch,I05,Chicken Rice,52,52,0,0,100,52,38,3,High,0,None,Weekend,0,Sunny,29.0,1,Before service end,61,synthetic_simulation
+2026-11-08,Lunch,I06,Lemon Rice,47,47,0,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,29.0,1,Before service end,56,synthetic_simulation
+2026-11-08,Breakfast,I07,Poori,33,33,0,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,29.0,1,Before service end,43,synthetic_simulation
+2026-11-08,Lunch,I08,Sambar Rice,50,44,6,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,29.0,0,,44,synthetic_simulation
+2026-11-08,Evening,I09,Sandwich,37,37,0,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,29.0,1,Before service end,42,synthetic_simulation
+2026-11-08,Evening,I10,Veg Puff,54,46,8,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,29.0,0,,46,synthetic_simulation
+2026-11-08,All Day,I11,Tea,92,92,0,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,29.0,1,Before service end,124,synthetic_simulation
+2026-11-08,Evening,I12,Fresh Juice,31,31,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,29.0,1,Before service end,32,synthetic_simulation
+2026-11-09,Breakfast,I01,Idli,88,88,0,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,22.9,1,Before service end,98,synthetic_simulation
+2026-11-09,Breakfast,I02,Masala Dosa,71,71,0,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,22.9,1,Before service end,77,synthetic_simulation
+2026-11-09,Breakfast,I03,Pongal,59,59,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,22.9,0,,59,synthetic_simulation
+2026-11-09,Lunch,I04,Veg Meals,95,95,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,22.9,1,Before service end,108,synthetic_simulation
+2026-11-09,Lunch,I05,Chicken Rice,80,80,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,22.9,0,,80,synthetic_simulation
+2026-11-09,Lunch,I06,Lemon Rice,65,52,13,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,22.9,0,,52,synthetic_simulation
+2026-11-09,Breakfast,I07,Poori,56,56,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,22.9,1,Before service end,60,synthetic_simulation
+2026-11-09,Lunch,I08,Sambar Rice,58,58,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,22.9,1,Before service end,80,synthetic_simulation
+2026-11-09,Evening,I09,Sandwich,50,34,16,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,22.9,0,,34,synthetic_simulation
+2026-11-09,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,22.9,1,Before service end,80,synthetic_simulation
+2026-11-09,All Day,I11,Tea,155,155,0,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,22.9,1,Before service end,159,synthetic_simulation
+2026-11-09,Evening,I12,Fresh Juice,44,44,0,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,22.9,0,,44,synthetic_simulation
+2026-11-10,Breakfast,I01,Idli,101,101,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,26.4,1,Before service end,108,synthetic_simulation
+2026-11-10,Breakfast,I02,Masala Dosa,72,72,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,26.4,1,Before service end,87,synthetic_simulation
+2026-11-10,Breakfast,I03,Pongal,65,65,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,26.4,1,Before service end,71,synthetic_simulation
+2026-11-10,Lunch,I04,Veg Meals,95,95,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,26.4,1,Before service end,127,synthetic_simulation
+2026-11-10,Lunch,I05,Chicken Rice,87,86,1,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,26.4,0,,86,synthetic_simulation
+2026-11-10,Lunch,I06,Lemon Rice,61,61,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,26.4,1,Before service end,70,synthetic_simulation
+2026-11-10,Breakfast,I07,Poori,61,61,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,26.4,1,Before service end,65,synthetic_simulation
+2026-11-10,Lunch,I08,Sambar Rice,71,71,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,26.4,1,Before service end,75,synthetic_simulation
+2026-11-10,Evening,I09,Sandwich,56,52,4,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,26.4,0,,52,synthetic_simulation
+2026-11-10,Evening,I10,Veg Puff,75,74,1,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,26.4,0,,74,synthetic_simulation
+2026-11-10,All Day,I11,Tea,163,163,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,26.4,1,Before service end,164,synthetic_simulation
+2026-11-10,Evening,I12,Fresh Juice,40,39,1,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,26.4,0,,39,synthetic_simulation
+2026-11-11,Breakfast,I01,Idli,89,84,5,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.1,0,,84,synthetic_simulation
+2026-11-11,Breakfast,I02,Masala Dosa,72,72,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.1,1,Before service end,86,synthetic_simulation
+2026-11-11,Breakfast,I03,Pongal,59,59,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.1,1,Before service end,66,synthetic_simulation
+2026-11-11,Lunch,I04,Veg Meals,102,102,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.1,1,Before service end,114,synthetic_simulation
+2026-11-11,Lunch,I05,Chicken Rice,80,79,1,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.1,0,,79,synthetic_simulation
+2026-11-11,Lunch,I06,Lemon Rice,66,66,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.1,1,Before service end,77,synthetic_simulation
+2026-11-11,Breakfast,I07,Poori,60,51,9,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.1,0,,51,synthetic_simulation
+2026-11-11,Lunch,I08,Sambar Rice,75,64,11,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.1,0,,64,synthetic_simulation
+2026-11-11,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.1,1,Before service end,60,synthetic_simulation
+2026-11-11,Evening,I10,Veg Puff,76,76,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.1,1,Before service end,83,synthetic_simulation
+2026-11-11,All Day,I11,Tea,147,147,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.1,1,Before service end,173,synthetic_simulation
+2026-11-11,Evening,I12,Fresh Juice,46,46,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.1,1,Before service end,48,synthetic_simulation
+2026-11-12,Breakfast,I01,Idli,81,80,1,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,29.6,0,,80,synthetic_simulation
+2026-11-12,Breakfast,I02,Masala Dosa,76,60,16,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,29.6,0,,60,synthetic_simulation
+2026-11-12,Breakfast,I03,Pongal,64,64,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,29.6,1,Before service end,75,synthetic_simulation
+2026-11-12,Lunch,I04,Veg Meals,100,81,19,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,29.6,0,,81,synthetic_simulation
+2026-11-12,Lunch,I05,Chicken Rice,76,76,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,29.6,1,Before service end,97,synthetic_simulation
+2026-11-12,Lunch,I06,Lemon Rice,53,53,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,29.6,1,Before service end,67,synthetic_simulation
+2026-11-12,Breakfast,I07,Poori,51,51,0,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,29.6,1,Before service end,60,synthetic_simulation
+2026-11-12,Lunch,I08,Sambar Rice,59,59,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,29.6,1,Before service end,72,synthetic_simulation
+2026-11-12,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,29.6,1,Before service end,54,synthetic_simulation
+2026-11-12,Evening,I10,Veg Puff,68,68,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,29.6,1,Before service end,71,synthetic_simulation
+2026-11-12,All Day,I11,Tea,142,114,28,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,29.6,0,,114,synthetic_simulation
+2026-11-12,Evening,I12,Fresh Juice,37,37,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,29.6,1,Before service end,42,synthetic_simulation
+2026-11-13,Breakfast,I01,Idli,95,91,4,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,30.0,0,,91,synthetic_simulation
+2026-11-13,Breakfast,I02,Masala Dosa,84,84,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,30.0,1,Before service end,97,synthetic_simulation
+2026-11-13,Breakfast,I03,Pongal,68,68,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,30.0,0,,68,synthetic_simulation
+2026-11-13,Lunch,I04,Veg Meals,107,98,9,0,85,42,30,3,High,0,None,Weekday,0,Sunny,30.0,0,,98,synthetic_simulation
+2026-11-13,Lunch,I05,Chicken Rice,84,84,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,30.0,1,Before service end,95,synthetic_simulation
+2026-11-13,Lunch,I06,Lemon Rice,66,66,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,30.0,1,Before service end,78,synthetic_simulation
+2026-11-13,Breakfast,I07,Poori,64,64,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,30.0,1,Before service end,70,synthetic_simulation
+2026-11-13,Lunch,I08,Sambar Rice,80,51,29,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,30.0,0,,51,synthetic_simulation
+2026-11-13,Evening,I09,Sandwich,51,36,15,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,30.0,0,,36,synthetic_simulation
+2026-11-13,Evening,I10,Veg Puff,81,81,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,30.0,1,Before service end,99,synthetic_simulation
+2026-11-13,All Day,I11,Tea,150,143,7,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,30.0,0,,143,synthetic_simulation
+2026-11-13,Evening,I12,Fresh Juice,41,41,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,30.0,1,Before service end,56,synthetic_simulation
+2026-11-14,Breakfast,I01,Idli,69,66,3,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,30.9,0,,66,synthetic_simulation
+2026-11-14,Breakfast,I02,Masala Dosa,63,55,8,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,30.9,0,,55,synthetic_simulation
+2026-11-14,Breakfast,I03,Pongal,42,42,0,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,30.9,1,Before service end,55,synthetic_simulation
+2026-11-14,Lunch,I04,Veg Meals,73,73,0,0,85,42,30,3,High,0,None,Weekend,0,Sunny,30.9,1,Before service end,79,synthetic_simulation
+2026-11-14,Lunch,I05,Chicken Rice,58,58,0,0,100,52,38,3,High,0,None,Weekend,0,Sunny,30.9,1,Before service end,79,synthetic_simulation
+2026-11-14,Lunch,I06,Lemon Rice,51,51,0,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,30.9,1,Before service end,65,synthetic_simulation
+2026-11-14,Breakfast,I07,Poori,43,41,2,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,30.9,0,,41,synthetic_simulation
+2026-11-14,Lunch,I08,Sambar Rice,49,49,0,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,30.9,1,Before service end,52,synthetic_simulation
+2026-11-14,Evening,I09,Sandwich,36,36,0,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,30.9,1,Before service end,42,synthetic_simulation
+2026-11-14,Evening,I10,Veg Puff,59,48,11,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,30.9,0,,48,synthetic_simulation
+2026-11-14,All Day,I11,Tea,113,99,14,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,30.9,0,,99,synthetic_simulation
+2026-11-14,Evening,I12,Fresh Juice,32,32,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,30.9,1,Before service end,33,synthetic_simulation
+2026-11-15,Breakfast,I01,Idli,55,55,0,0,25,9,12,4,Low,0,None,Weekend,0,Sunny,31.1,1,Before service end,70,synthetic_simulation
+2026-11-15,Breakfast,I02,Masala Dosa,53,51,2,0,55,22,20,3,Medium,0,None,Weekend,0,Sunny,31.1,0,,51,synthetic_simulation
+2026-11-15,Breakfast,I03,Pongal,44,39,5,0,35,14,13,4,Low,0,None,Weekend,0,Sunny,31.1,0,,39,synthetic_simulation
+2026-11-15,Lunch,I04,Veg Meals,67,62,5,0,85,42,30,3,High,0,None,Weekend,0,Sunny,31.1,0,,62,synthetic_simulation
+2026-11-15,Lunch,I05,Chicken Rice,57,56,1,0,100,52,38,3,High,0,None,Weekend,0,Sunny,31.1,0,,56,synthetic_simulation
+2026-11-15,Lunch,I06,Lemon Rice,44,44,0,0,55,22,18,4,Medium,0,None,Weekend,0,Sunny,31.1,0,,44,synthetic_simulation
+2026-11-15,Breakfast,I07,Poori,38,38,0,0,40,16,15,3,Medium,0,None,Weekend,0,Sunny,31.1,1,Before service end,41,synthetic_simulation
+2026-11-15,Lunch,I08,Sambar Rice,48,48,0,0,60,25,20,4,Medium,0,None,Weekend,0,Sunny,31.1,1,Before service end,54,synthetic_simulation
+2026-11-15,Evening,I09,Sandwich,34,34,0,0,45,18,16,5,Medium,0,None,Weekend,0,Sunny,31.1,1,Before service end,37,synthetic_simulation
+2026-11-15,Evening,I10,Veg Puff,52,52,0,0,25,10,10,8,Low,0,None,Weekend,0,Sunny,31.1,1,Before service end,62,synthetic_simulation
+2026-11-15,All Day,I11,Tea,105,105,0,0,12,4,6,2,Low,0,None,Weekend,0,Sunny,31.1,1,Before service end,107,synthetic_simulation
+2026-11-15,Evening,I12,Fresh Juice,27,27,0,0,35,15,12,2,Low,0,None,Weekend,0,Sunny,31.1,1,Before service end,39,synthetic_simulation
+2026-11-16,Breakfast,I01,Idli,100,98,2,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,26.8,0,,98,synthetic_simulation
+2026-11-16,Breakfast,I02,Masala Dosa,74,74,0,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,26.8,1,Before service end,83,synthetic_simulation
+2026-11-16,Breakfast,I03,Pongal,59,59,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,26.8,0,,59,synthetic_simulation
+2026-11-16,Lunch,I04,Veg Meals,92,92,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,26.8,1,Before service end,100,synthetic_simulation
+2026-11-16,Lunch,I05,Chicken Rice,81,81,0,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,26.8,1,Before service end,82,synthetic_simulation
+2026-11-16,Lunch,I06,Lemon Rice,60,60,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,26.8,1,Before service end,61,synthetic_simulation
+2026-11-16,Breakfast,I07,Poori,58,50,8,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,26.8,0,,50,synthetic_simulation
+2026-11-16,Lunch,I08,Sambar Rice,68,68,0,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,26.8,1,Before service end,77,synthetic_simulation
+2026-11-16,Evening,I09,Sandwich,49,49,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,26.8,1,Before service end,58,synthetic_simulation
+2026-11-16,Evening,I10,Veg Puff,77,77,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,26.8,1,Before service end,84,synthetic_simulation
+2026-11-16,All Day,I11,Tea,142,142,0,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,26.8,1,Before service end,156,synthetic_simulation
+2026-11-16,Evening,I12,Fresh Juice,41,41,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,26.8,1,Before service end,58,synthetic_simulation
+2026-11-17,Breakfast,I01,Idli,84,84,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,32.0,1,Before service end,103,synthetic_simulation
+2026-11-17,Breakfast,I02,Masala Dosa,76,76,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,32.0,1,Before service end,93,synthetic_simulation
+2026-11-17,Breakfast,I03,Pongal,67,57,10,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,32.0,0,,57,synthetic_simulation
+2026-11-17,Lunch,I04,Veg Meals,92,92,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,32.0,1,Before service end,116,synthetic_simulation
+2026-11-17,Lunch,I05,Chicken Rice,86,86,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,32.0,1,Before service end,107,synthetic_simulation
+2026-11-17,Lunch,I06,Lemon Rice,73,70,3,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,32.0,0,,70,synthetic_simulation
+2026-11-17,Breakfast,I07,Poori,58,58,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,32.0,1,Before service end,64,synthetic_simulation
+2026-11-17,Lunch,I08,Sambar Rice,73,69,4,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,32.0,0,,69,synthetic_simulation
+2026-11-17,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,32.0,1,Before service end,58,synthetic_simulation
+2026-11-17,Evening,I10,Veg Puff,79,76,3,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,32.0,0,,76,synthetic_simulation
+2026-11-17,All Day,I11,Tea,139,139,0,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,32.0,1,Before service end,163,synthetic_simulation
+2026-11-17,Evening,I12,Fresh Juice,46,39,7,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,32.0,0,,39,synthetic_simulation
+2026-11-18,Breakfast,I01,Idli,100,99,1,0,25,9,12,4,Low,0,None,Weekday,0,Rainy,27.5,0,,99,synthetic_simulation
+2026-11-18,Breakfast,I02,Masala Dosa,78,75,3,0,55,22,20,3,Medium,0,None,Weekday,0,Rainy,27.5,0,,75,synthetic_simulation
+2026-11-18,Breakfast,I03,Pongal,61,61,0,0,35,14,13,4,Low,0,None,Weekday,0,Rainy,27.5,0,,61,synthetic_simulation
+2026-11-18,Lunch,I04,Veg Meals,96,96,0,0,85,42,30,3,High,0,None,Weekday,0,Rainy,27.5,1,Before service end,115,synthetic_simulation
+2026-11-18,Lunch,I05,Chicken Rice,75,75,0,0,100,52,38,3,High,0,None,Weekday,0,Rainy,27.5,1,Before service end,97,synthetic_simulation
+2026-11-18,Lunch,I06,Lemon Rice,69,69,0,0,55,22,18,4,Medium,0,None,Weekday,0,Rainy,27.5,1,Before service end,71,synthetic_simulation
+2026-11-18,Breakfast,I07,Poori,65,65,0,0,40,16,15,3,Medium,0,None,Weekday,0,Rainy,27.5,1,Before service end,66,synthetic_simulation
+2026-11-18,Lunch,I08,Sambar Rice,62,62,0,0,60,25,20,4,Medium,0,None,Weekday,0,Rainy,27.5,1,Before service end,67,synthetic_simulation
+2026-11-18,Evening,I09,Sandwich,52,40,12,0,45,18,16,5,Medium,0,None,Weekday,0,Rainy,27.5,0,,40,synthetic_simulation
+2026-11-18,Evening,I10,Veg Puff,78,78,0,0,25,10,10,8,Low,0,None,Weekday,0,Rainy,27.5,1,Before service end,87,synthetic_simulation
+2026-11-18,All Day,I11,Tea,159,149,10,0,12,4,6,2,Low,0,None,Weekday,0,Rainy,27.5,0,,149,synthetic_simulation
+2026-11-18,Evening,I12,Fresh Juice,47,34,13,0,35,15,12,2,Low,0,None,Weekday,0,Rainy,27.5,0,,34,synthetic_simulation
+2026-11-19,Breakfast,I01,Idli,85,85,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,101,synthetic_simulation
+2026-11-19,Breakfast,I02,Masala Dosa,69,60,9,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.8,0,,60,synthetic_simulation
+2026-11-19,Breakfast,I03,Pongal,52,52,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,54,synthetic_simulation
+2026-11-19,Lunch,I04,Veg Meals,97,97,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.8,1,Before service end,123,synthetic_simulation
+2026-11-19,Lunch,I05,Chicken Rice,76,76,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.8,1,Before service end,87,synthetic_simulation
+2026-11-19,Lunch,I06,Lemon Rice,66,65,1,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.8,0,,65,synthetic_simulation
+2026-11-19,Breakfast,I07,Poori,57,57,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,59,synthetic_simulation
+2026-11-19,Lunch,I08,Sambar Rice,64,64,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,69,synthetic_simulation
+2026-11-19,Evening,I09,Sandwich,41,41,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.8,1,Before service end,43,synthetic_simulation
+2026-11-19,Evening,I10,Veg Puff,74,74,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,77,synthetic_simulation
+2026-11-19,All Day,I11,Tea,145,131,14,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.8,0,,131,synthetic_simulation
+2026-11-19,Evening,I12,Fresh Juice,36,36,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.8,1,Before service end,45,synthetic_simulation
+2026-11-20,Breakfast,I01,Idli,91,91,0,0,25,9,12,4,Low,0,None,Weekday,0,Sunny,31.9,1,Before service end,111,synthetic_simulation
+2026-11-20,Breakfast,I02,Masala Dosa,86,86,0,0,55,22,20,3,Medium,0,None,Weekday,0,Sunny,31.9,1,Before service end,88,synthetic_simulation
+2026-11-20,Breakfast,I03,Pongal,65,65,0,0,35,14,13,4,Low,0,None,Weekday,0,Sunny,31.9,1,Before service end,76,synthetic_simulation
+2026-11-20,Lunch,I04,Veg Meals,102,102,0,0,85,42,30,3,High,0,None,Weekday,0,Sunny,31.9,1,Before service end,108,synthetic_simulation
+2026-11-20,Lunch,I05,Chicken Rice,89,89,0,0,100,52,38,3,High,0,None,Weekday,0,Sunny,31.9,1,Before service end,99,synthetic_simulation
+2026-11-20,Lunch,I06,Lemon Rice,70,70,0,0,55,22,18,4,Medium,0,None,Weekday,0,Sunny,31.9,1,Before service end,80,synthetic_simulation
+2026-11-20,Breakfast,I07,Poori,62,62,0,0,40,16,15,3,Medium,0,None,Weekday,0,Sunny,31.9,1,Before service end,73,synthetic_simulation
+2026-11-20,Lunch,I08,Sambar Rice,78,78,0,0,60,25,20,4,Medium,0,None,Weekday,0,Sunny,31.9,1,Before service end,87,synthetic_simulation
+2026-11-20,Evening,I09,Sandwich,47,47,0,0,45,18,16,5,Medium,0,None,Weekday,0,Sunny,31.9,1,Before service end,52,synthetic_simulation
+2026-11-20,Evening,I10,Veg Puff,84,84,0,0,25,10,10,8,Low,0,None,Weekday,0,Sunny,31.9,1,Before service end,105,synthetic_simulation
+2026-11-20,All Day,I11,Tea,154,138,16,0,12,4,6,2,Low,0,None,Weekday,0,Sunny,31.9,0,,138,synthetic_simulation
+2026-11-20,Evening,I12,Fresh Juice,46,46,0,0,35,15,12,2,Low,0,None,Weekday,0,Sunny,31.9,1,Before service end,55,synthetic_simulation
+2026-11-21,Breakfast,I01,Idli,68,68,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,30.1,1,Before service end,72,synthetic_simulation
+2026-11-21,Breakfast,I02,Masala Dosa,61,61,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,30.1,1,Before service end,65,synthetic_simulation
+2026-11-21,Breakfast,I03,Pongal,51,51,0,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,30.1,1,Before service end,54,synthetic_simulation
+2026-11-21,Lunch,I04,Veg Meals,81,81,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,30.1,1,Before service end,86,synthetic_simulation
+2026-11-21,Lunch,I05,Chicken Rice,64,64,0,0,100,52,38,3,High,0,None,Weekend,0,Rainy,30.1,1,Before service end,66,synthetic_simulation
+2026-11-21,Lunch,I06,Lemon Rice,52,52,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,30.1,1,Before service end,55,synthetic_simulation
+2026-11-21,Breakfast,I07,Poori,47,47,0,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,30.1,1,Before service end,53,synthetic_simulation
+2026-11-21,Lunch,I08,Sambar Rice,51,51,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,30.1,1,Before service end,58,synthetic_simulation
+2026-11-21,Evening,I09,Sandwich,39,37,2,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,30.1,0,,37,synthetic_simulation
+2026-11-21,Evening,I10,Veg Puff,70,67,3,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,30.1,0,,67,synthetic_simulation
+2026-11-21,All Day,I11,Tea,122,122,0,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,30.1,1,Before service end,128,synthetic_simulation
+2026-11-21,Evening,I12,Fresh Juice,35,35,0,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,30.1,1,Before service end,36,synthetic_simulation
+2026-11-22,Breakfast,I01,Idli,60,60,0,0,25,9,12,4,Low,0,None,Weekend,0,Rainy,26.2,1,Before service end,76,synthetic_simulation
+2026-11-22,Breakfast,I02,Masala Dosa,53,53,0,0,55,22,20,3,Medium,0,None,Weekend,0,Rainy,26.2,0,,53,synthetic_simulation
+2026-11-22,Breakfast,I03,Pongal,43,43,0,0,35,14,13,4,Low,0,None,Weekend,0,Rainy,26.2,1,Before service end,49,synthetic_simulation
+2026-11-22,Lunch,I04,Veg Meals,68,68,0,0,85,42,30,3,High,0,None,Weekend,0,Rainy,26.2,1,Before service end,85,synthetic_simulation
+2026-11-22,Lunch,I05,Chicken Rice,67,58,9,0,100,52,38,3,High,0,None,Weekend,0,Rainy,26.2,0,,58,synthetic_simulation
+2026-11-22,Lunch,I06,Lemon Rice,42,42,0,0,55,22,18,4,Medium,0,None,Weekend,0,Rainy,26.2,1,Before service end,50,synthetic_simulation
+2026-11-22,Breakfast,I07,Poori,37,37,0,0,40,16,15,3,Medium,0,None,Weekend,0,Rainy,26.2,1,Before service end,39,synthetic_simulation
+2026-11-22,Lunch,I08,Sambar Rice,46,46,0,0,60,25,20,4,Medium,0,None,Weekend,0,Rainy,26.2,1,Before service end,57,synthetic_simulation
+2026-11-22,Evening,I09,Sandwich,34,32,2,0,45,18,16,5,Medium,0,None,Weekend,0,Rainy,26.2,0,,32,synthetic_simulation
+2026-11-22,Evening,I10,Veg Puff,50,50,0,0,25,10,10,8,Low,0,None,Weekend,0,Rainy,26.2,1,Before service end,62,synthetic_simulation
+2026-11-22,All Day,I11,Tea,106,104,2,0,12,4,6,2,Low,0,None,Weekend,0,Rainy,26.2,0,,104,synthetic_simulation
+2026-11-22,Evening,I12,Fresh Juice,31,30,1,0,35,15,12,2,Low,0,None,Weekend,0,Rainy,26.2,0,,30,synthetic_simulation
+2026-11-23,Breakfast,I01,Idli,86,86,0,0,25,9,12,4,Low,0,None,Weekday,0,Cloudy,32.5,1,Before service end,88,synthetic_simulation
+2026-11-23,Breakfast,I02,Masala Dosa,80,70,10,0,55,22,20,3,Medium,0,None,Weekday,0,Cloudy,32.5,0,,70,synthetic_simulation
+2026-11-23,Breakfast,I03,Pongal,62,62,0,0,35,14,13,4,Low,0,None,Weekday,0,Cloudy,32.5,1,Before service end,68,synthetic_simulation
+2026-11-23,Lunch,I04,Veg Meals,116,116,0,0,85,42,30,3,High,0,None,Weekday,0,Cloudy,32.5,1,Before service end,120,synthetic_simulation
+2026-11-23,Lunch,I05,Chicken Rice,75,68,7,0,100,52,38,3,High,0,None,Weekday,0,Cloudy,32.5,0,,68,synthetic_simulation
+2026-11-23,Lunch,I06,Lemon Rice,59,59,0,0,55,22,18,4,Medium,0,None,Weekday,0,Cloudy,32.5,1,Before service end,63,synthetic_simulation
+2026-11-23,Breakfast,I07,Poori,55,52,3,0,40,16,15,3,Medium,0,None,Weekday,0,Cloudy,32.5,0,,52,synthetic_simulation
+2026-11-23,Lunch,I08,Sambar Rice,69,62,7,0,60,25,20,4,Medium,0,None,Weekday,0,Cloudy,32.5,0,,62,synthetic_simulation
+2026-11-23,Evening,I09,Sandwich,51,51,0,0,45,18,16,5,Medium,0,None,Weekday,0,Cloudy,32.5,1,Before service end,53,synthetic_simulation
+2026-11-23,Evening,I10,Veg Puff,79,79,0,0,25,10,10,8,Low,0,None,Weekday,0,Cloudy,32.5,1,Before service end,86,synthetic_simulation
+2026-11-23,All Day,I11,Tea,170,152,18,0,12,4,6,2,Low,0,None,Weekday,0,Cloudy,32.5,0,,152,synthetic_simulation
+2026-11-23,Evening,I12,Fresh Juice,37,37,0,0,35,15,12,2,Low,0,None,Weekday,0,Cloudy,32.5,1,Before service end,47,synthetic_simulation

@@ -1,0 +1,24 @@
+column,type,description
+service_date,date,Service date
+meal_slot,string,Breakfast Lunch or Evening
+item_id,string,Unique menu item ID
+item_name,string,Menu item name
+units_prepared,integer,Units prepared
+units_sold,integer,Observed units sold
+leftover_units,integer,Unsold units remaining
+other_disposal_units,integer,Other documented disposal
+selling_price,float,Illustrative selling price INR
+unit_food_cost,float,Illustrative food cost INR per unit
+shortage_penalty,float,Illustrative shortage penalty INR per unit
+shelf_life_hours,float,Manager-supplied shelf-life assumption
+price_band,string,Low Medium or High
+event_flag,integer,1 if event occurs
+event_type,string,Event description including cancelled event
+day_type,string,Weekday or Weekend
+exam_flag,integer,Exam-period flag
+weather_condition,string,Synthetic weather category
+temperature_c,float,Synthetic temperature
+stockout_flag,integer,1 if stock-out occurred
+stockout_time,string,Simulated stock-out indicator text
+actual_demand,integer,Synthetic ground-truth demand; simulation evaluation only; never a feature
+data_source_type,string,synthetic_simulation for all generated records

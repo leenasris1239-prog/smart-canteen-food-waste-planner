@@ -1,0 +1,2 @@
+train_start,train_end,validation_end,test_start,test_end,train_rows_after_censor_exclusion,test_rows,baseline_MAE,model_MAE,baseline_RMSE,model_RMSE,baseline_WAPE,model_WAPE,model_version,data_note
+2026-09-08,2026-10-31,2026-11-12,2026-11-13,2026-11-23,279,132,12.463203463203463,10.151879312606583,15.094599656019705,13.019108376458103,0.1698299635741568,0.1383346824882904,rf-1.0.0,Synthetic benchmark. Test ground truth is simulation-only actual_demand.
